@@ -218,6 +218,45 @@ Assumptions:
 
 My recommendation is (i). LaBraM stays on Colab.
 
+### 5.3b Measured (2026-12-15): loading recipes and timings
+Tested on random input. Colab runs used cell 5b; Mac runs used a venv with braindecode 1.8.1 and torch 2.13 (CPU / MPS). **Colab's CPU runtime gives torch only 1 thread.**
+
+**Loading recipes that work under 1.8.1** (15e will use exactly these):
+- **CBraMod (B/C):** `from_pretrained(..., return_encoder_output=True)` → (B, 19, 2, 200). All 211 checkpoint tensors loaded. Unchanged.
+- **LaBraM (E):**
+  1. Load with its own config: `Labram.from_pretrained(repo, n_outputs=1)`. All 221 of 221 tensors load.
+  2. Set `patch_embed[0].n_patchs = 2`.
+  3. Keep only the first 3 rows of `temporal_embedding` (CLS + 2 one-second patches). This is the same first-n slicing as the original LaBraM; in 1.8.1 the model reads the patch count from its build-time n_times instead.
+  4. Forward with `m(x, ch_names=STD19, return_features=True)` → `features` (B, 38 = 19 ch × 2 patches, 200) and `cls_token` (B, 200).
+
+  Embedding = mean over the 2 patches per channel, flattened → 3800, the same pooling as B. The output is deterministic and depends on the input.
+- **EEGPT (F):**
+  1. Build `EEGPT(n_outputs=1, n_chans=19, chs_info=<our 19 10-20 names>, n_times=512, sfreq=256, chan_proj_type="none")`.
+  2. Load the checkpoint with `strict=False`, skipping only `chans_id`. 102 of 102 encoder tensors load identically; `chans_id` is rebuilt for our 19 names as [0, 2, 7, 9, 11, 13, 15, 25, 27, 29, 31, 33, 43, 45, 47, 49, 51, 59, 61], all among the 62 pretrained channel IDs. Only the unused probe head is random.
+
+  This works because the encoder attends across channels within each time patch and has no time position embedding, so the 2 s input (512 samples at 256 Hz, 15 patches of 64 with stride 32) needs no new weights. Input: 2 s resampled 200 → 256 Hz. Output `features` (B, 15, 4 × 512 = 2048); embedding = mean over patches → 2048.
+  - In 1.8.1, `from_pretrained` with the default `chan_proj_type` fails (19 vs 62 `chans_id`).
+  - With `chan_proj_type="none"` it loads, but only at 62 ch × 1024.
+
+**Timings (ms per trial):**
+
+| Model | Colab CPU (1 thread, measured) | Mac CPU 1 thread | Mac CPU 8 threads | Mac MPS |
+|---|---|---|---|---|
+| CBraMod 19×400 | **34.1** | 18.5 | 16.0 | — |
+| LaBraM 19×400 | ≈15 (scaled) | 8.2 | 7.4 | — |
+| EEGPT 19×512 | ≈320 (scaled) | 174 | 99.5 | **23.5** (matches CPU within 1e-5) |
+| EEGPT 62×1024 (native) | 2753 (measured) | — | — | — |
+
+The Colab/Mac 1-thread factor is 34.1 / 18.5 ≈ 1.85, measured on CBraMod.
+
+**15e cost** for 4 passes (clean and noise input, each with and without EA), assuming about 10k trials (the real count is printed by 15a; time scales linearly with it):
+- **LaBraM on Colab CPU:** ≈ 15 ms × 10k × 4 ≈ **10 min**.
+- **EEGPT on Colab CPU:** ≈ 320 ms × 10k ≈ 55 min per pass, **≈ 3.6 h** for 4 passes. **Over the 1 h limit.**
+- **EEGPT on the Mac with MPS:** ≈ 23.5 ms × 10k × 4 ≈ **16 min**, plus resampling.
+- 15a's in-memory recompute of B and C on Colab CPU ≈ 34 ms × 10k × 2 ≈ **11 min**, on every session that runs 15a.
+
+**Proposed decision:** run EEGPT's forward passes on the Mac (MPS) with a standalone script that reads `data/processed_all/` and writes `emb_F*.npz`, which you upload to `results_all/`. LaBraM and everything else stay on Colab CPU.
+
 ### 5.4 New order (Colab CPU work first, C retrain last)
 
 | # | Part | Where | Estimate (2-core CPU) |
@@ -226,7 +265,7 @@ My recommendation is (i). LaBraM stays on Colab.
 | 2 | **15f** word re-extraction (placed before the GPU gate) | Colab CPU | ~1.5–2 h (the OSF downloads dominate; can resume after a disconnect) |
 | 3 | GPU gate → CPU switch; **15g** probes on A, B, C v1 and D (+ word-level on D) | Colab CPU | 15a ~10–20 min; probes ~20–40 min |
 | 4 | **15h** ridge + CSLS + paired EEG-vs-noise test + BH-FDR + LOSO CV on A, B, C v1, D | Colab CPU | ~20–40 min; CV ≤ 1 h or skipped |
-| 5 | **15e** LaBraM on Colab; EEGPT as decided in 5.3. Then 15g and 15h add the E/F rows. Results are cached per representation, so only the new rows are computed. | Colab CPU (+ Mac for F) | E ~15–30 min, including head evaluation (~30–60 min of MLP fits on CPU); F see 5.3 |
+| 5 | **15e** LaBraM on Colab (~10 min of forward passes); EEGPT forward passes on the Mac with MPS (~16 min), see 5.3b. Then 15g and 15h add the E/F rows. Results are cached per representation, so only the new rows are computed. | Colab CPU (+ Mac for F) | E ~15–30 min, including head evaluation (~30–60 min of MLP fits on CPU); F see 5.3 |
 | 6 | **Final** master table, figures, discussion | Colab CPU | ~5–10 min |
 | 7 | **Optional C retrain** + FORCE recompute of everything that depends on C | Colab CPU or Mac | SSL 8–15 epochs ≈ 45–90 min; recompute of P5, 15c, P6, 16b, P7, 17d ≈ 1.5–3 h (those cells are not cached per representation, so they recompute A and B as well) → **over 1 h. Recommend running it on the Mac**, or keeping C v1 and listing the leak as a limitation. |
 
