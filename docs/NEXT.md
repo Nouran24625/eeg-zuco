@@ -24,7 +24,8 @@ As of 2026-12-15, all remaining code is written, tested on synthetic data, and p
 |---|---|---|---|
 | A | Colab (CPU) | Let the running 15f finish; nothing to do if it has finished | — |
 | B | Mac | Download 3 files from Drive → run `scripts/eegpt_embed_mac.py` → upload 9 files | ~30–45 min (incl. transfers) |
-| C | Colab (CPU) | Setup → 15f re-check → GPU gate → 15a → 15c → 15d → 15e → 15g → 15h → 18 → 15i | ~3–4 h on the first run (can be split over several sessions) |
+| C | Colab (CPU) | Setup → 15f re-check → GPU gate → 15a → 15c → 15d → 15e → 15g → 15h (ridge) → 18 → 15i | ~3–3.5 h (can be split over several sessions) |
+| C+ | Colab (CPU), optional | 15h again with the MLP head → 15i | ~3 h more |
 | D | (you) | Read `final_key_numbers_blocked.md`, the master table and the figures; write the report | — |
 
 B and C can overlap: start C (up to 15d) while the Mac script runs, but run **15e only after the B files are uploaded**. Otherwise EEGPT is reported as `[pending]`; you can still add it later, see "Adding EEGPT later".
@@ -154,7 +155,8 @@ Run `# === 15g.`.
 - **sentence length:** compare EEG with `Control: length-only`.
 - **Word level:** compare `EEG` against `Control: fixation measures only` and `EEG + fixation measures`.
 
-### C4. 15h: heads, paired tests, leave-subjects-out CV (~1.5 h on the first run with A–F and the EA variants; an estimate, not measured on the real data)
+### C4. 15h: heads, paired tests, leave-subjects-out CV (pass 1, ridge only: ~1–1.5 h)
+These times are scaled from a synthetic run on the Mac at realistic sizes: ZuCo 1 took ~19 min on one thread, almost all of it in the MLP fits. Leave `RUN_MLP_15H = False` (the default) for this pass.
 If the session may not last that long, run it anyway: each finished representation is saved, so after a disconnect you only redo the setup (C0 without 15f, then C1), run 15e, 15g and 15h again (finished pieces load in seconds), and 15h continues where it stopped.
 Run `# === 15h.`.
 
@@ -163,11 +165,13 @@ Run `# === 15h.`.
 - Then `p5h_loso_zuco1_A_blocked.csv ...` (the CV; no EA variants), and `[zuco1] done (x min)`.
 
 **What to check:**
-- **The MLP (CLIP) + cosine rows should reproduce P5/15c.** For A, B and C, the single-trial MRR and 2-vs-2 should be close to the P5/15c values. They are not bit-identical, because the original ran on a GPU and this runs on a CPU.
+- **(Pass 2 only) The MLP (CLIP) + cosine rows should reproduce P5/15c.** For A, B and C, the single-trial MRR and 2-vs-2 should be close to the P5/15c values. They are not bit-identical, because the original ran on a GPU and this runs on a CPU.
 - **Paired test:** `delta_mrr` > 0 with a small `q_bh` is the only evidence that EEG carries sentence information beyond the noise control.
 - **LOSO table:** `n_folds = 5`. The pooled paired test has about 5× more queries than the fixed split.
 
-If it is too slow, set `RUN_MLP_15H = False` (ridge only, about 3× faster) or `RUN_LOSO = False` at the top of the cell, and run it again. Finished pieces are kept.
+If even pass 1 is too slow, set `RUN_LOSO = False` at the top of the cell and run it again. Finished pieces are kept.
+
+**Optional pass 2 (C+, ~3 h, any later session):** set `RUN_MLP_15H = True` at the top of 15h. Run C0 (without 15f), C1 and 15e, then 15g (cached, seconds), then 15h, then 15i. This adds the MLP (CLIP) rows, which reproduce P5/15c, and their paired tests. The pass is cached per representation, so a disconnect only loses the representation in progress: repeat the same sequence. Afterwards, 15i reports the heads of the most recent 15h run. To return to the ridge-only tables, set `RUN_MLP_15H = False` and run 15h (seconds, cached) and 15i again.
 
 ### C5. Final tables (~2 min)
 
