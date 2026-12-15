@@ -1,6 +1,7 @@
 # PLAN: next steps for `eeg_project_final_v2-2.ipynb`
 
-Status: **draft, waiting for approval.** Nothing in the notebook has been changed yet.
+Status: **approved 2026-12-15, revised the same day for CPU-only Colab** (§5 supersedes the GPU estimates in §4).
+Done: part 1, cell 5b (verification snippet), with braindecode pinned to 1.8.1 (commit 3bcca82). Its output has not been received yet.
 Sources read: `CLAUDE.md`, `docs/EEG project description.pdf`, and the sources of all 39 notebook cells (outputs were not loaded).
 Hugging Face model cards and configs, braindecode docs and PyPI were read on 2026-12-15.
 
@@ -74,7 +75,7 @@ These values were read from each repo's `config.json` and `README.md`. "n/s" = n
 ### 2.2 Euclidean Alignment (EA) option
 For each subject: R_s = the mean over that subject's trials of the 19×19 spatial covariance. Then X̃ = R_s^{-1/2} X. EA needs no labels and uses only the subject's own trials, so test subjects are aligned with their own label-free statistics, which the rules allow. It is applied to X_19 before every encoder (A on 105 ch with its own R_s), as an `_ea` variant of every representation.
 
-### 2.3 Colab verification snippet (run on the GPU runtime, about 5 min, before writing 15e)
+### 2.3 Colab verification snippet (now cell 5b; CPU runtime, a few minutes)
 ```python
 import braindecode, torch, numpy as np, mne, importlib
 print("braindecode", braindecode.__version__)
@@ -130,7 +131,7 @@ It contains **no word text, no word position in the sentence, no fixation count 
 
 Each new code cell gets a markdown explanation cell before it, in the existing style. Each cell caches its result to `results_all/*_blocked.csv` (or `emb_*.npz`) and skips the work when the file exists (`FORCE_*` flags). Edits go to the .ipynb as JSON, the existing cells and outputs are left as they are, and nbformat validates the file. They are inserted after 15d unless stated otherwise.
 
-### (a) 15e: two more frozen foundation models + EA (GPU forward passes only)
+### (a) 15e: two more frozen foundation models + EA (forward passes only, device-agnostic)
 - **E = LaBraM** and **F = EEGPT** (input resampled to 256 Hz), both frozen. Embedding = the mean of encoder tokens over time (and channels if needed), as with B.
 - An **EA variant** of A, B, E and F (`A_ea`, `B_ea`, …). C uses the existing checkpoint (or the retrained one, see §1.4-2).
 - Forward passes per dataset: clean X, and the **same noise-input X** as P5 (seed 123, train-subject channel statistics), so the noise control passes through each encoder. Cached to `emb_{E,F}{_ea}_{ds}.npz` and `emb_noise_*`.
@@ -182,21 +183,52 @@ Each new code cell gets a markdown explanation cell before it, in the existing s
 
 ---
 
-## 5. Run order and budget
+## 5. Decisions (approved) and run order for a CPU-only Colab
 
-| Step | Runtime | Estimate |
-|---|---|---|
-| Verification snippet (§2.3) | GPU | ~5 min |
-| 15f word re-extraction | CPU | ~1.5–2 h |
-| 15e embeddings (+ optional C retrain) | GPU | ~15–25 min (+10–20 min) |
-| 15e evaluation, 15g, 15h, 15i | CPU (can run after the GPU cells in the same session, or on a CPU runtime from cached embeddings) | ~1.5–2.5 h |
-| Final RUN_FAST=False re-run of P5–P7 | CPU/GPU | Existing cells retrain MLP heads. If C is not retrained, the GPU cost is the heads only. The time depends on the current cell timings, which I have not read. |
+### 5.1 Decisions
+1. braindecode is pinned to **1.8.1**. If LaBraM or EEGPT does not load under it (cell 5b), I report that before switching versions or models.
+2. **C retrain** on train subjects × train sentences only. **Now optional and last.** If it runs, C and everything cached from C are recomputed (FORCE), and the old C stays in the report as one row labelled "C (v1, SSL saw test-sentence EEG)". If it is skipped, the report shows C v1 and lists the leak as a limitation.
+3. 15f goes before the GPU gate.
+4. A paired test of EEG against the noise control, and BH-FDR across the family.
+5. Leave-subjects-out CV (5 folds over subjects) for the **headline retrieval only**, with ridge heads on cached embeddings. It is skipped if it would take more than about 1 h of CPU (the cell measures this and prints an ETA first).
+6. No E/F under degradations.
+7. Notebook renamed to `eeg_project_final_v2.ipynb` (done, ed5f32f).
 
-**Total GPU:** about 20–50 min. Everything else runs on CPU. End-to-end contrastive training is skipped, as you asked.
+### 5.2 Device rules for all new cells
+- Every new cell uses `DEVICE` from cell 2 (cuda, then mps, then cpu). Nothing assumes CUDA.
+- Every forward-pass loop times its first batches, prints an ETA, and **stops with a message if the ETA is over 60 min**, unless `ALLOW_LONG_CPU = True`. Nothing silently runs for hours.
+- The **GPU gate** cell becomes a switch: `ALLOW_CPU_AFTER_GATE = True` lets Run all continue on a CPU runtime. Cells after the gate are already cached (P3, P4, P5, 15c, 15d, P6, 16b, P7, 17c, 17d), so they only read CSVs.
+  - Exceptions: **15a** recomputes B and C in memory (two CBraMod forward passes over all trials), and **17b** has no cache, so it refits its MLP heads.
 
-## 6. Decisions needed before implementation
-1. Pin braindecode, and to which version (decide after the snippet output).
-2. Retrain C on train sentences only, or document the leak (§1.4-2).
-3. E/F choice: LaBraM + EEGPT (recommended), or CodeBrain/EEGDINO.
-4. 15f placement before the GPU gate, and the 1.5–2 h CPU re-download.
-5. Optional extras: E/F under the P6 degradations, and leave-subjects-out CV.
+### 5.3 CPU cost estimates (2-core Colab CPU; *estimates*, not measured)
+Assumptions:
+- About **8–10k trials** in total: ZuCo 1 has about 300 NR sentences × 12 subjects and ZuCo 2 about 350 × 18, minus the trials filtered out. The real count is printed by cell 15a, which I have not read.
+- About 20–50 GFLOP/s effective throughput on 2 cores.
+
+| Model | Tokens per trial | Params | One pass over all trials (2-core CPU) |
+|---|---|---|---|
+| CBraMod (B, C) | 19 ch × 2 patches = 38 | ~5M | ~2–5 min |
+| LaBraM (E) | 19 × 2 = 38 | ~6M (base, from the paper; cell 5b prints the real value) | ~2–6 min |
+| EEGPT (F) | 19 × 8 patches = 152 (512 samples @ 256 Hz, 64-sample patches) | **unknown until 5b prints `params_M`**: ~25M would give ~15–30 min per pass; ~100M would give ~1–2 h per pass | **at risk** |
+
+15e needs **4 passes per model**: clean and noise-input, each with and without EA. If EEGPT is about 25M parameters, F alone takes about 1–2 h on the Colab CPU. That is over the 1 h limit, so **I flag it now, as you asked.** Options, decided once 5b prints the parameter count:
+- (i) Run F on your Mac (M3, MPS or 8 CPU cores): a standalone script reads only `data/processed_all/` and writes `emb_F*.npz`, which you upload to `results_all/`.
+- (ii) Run only 2 passes on Colab (clean and noise-input, raw only), with EA for EEGPT left out.
+- (iii) Replace EEGPT with CodeBrain or EEGDINO (19 ch at 200 Hz like CBraMod; cheap, but less diverse).
+
+My recommendation is (i). LaBraM stays on Colab.
+
+### 5.4 New order (Colab CPU work first, C retrain last)
+
+| # | Part | Where | Estimate (2-core CPU) |
+|---|---|---|---|
+| 1 | Cell 5b verification (done; waiting for output) | Colab CPU | ~5 min |
+| 2 | **15f** word re-extraction (placed before the GPU gate) | Colab CPU | ~1.5–2 h (the OSF downloads dominate; can resume after a disconnect) |
+| 3 | GPU gate → CPU switch; **15g** probes on A, B, C v1 and D (+ word-level on D) | Colab CPU | 15a ~10–20 min; probes ~20–40 min |
+| 4 | **15h** ridge + CSLS + paired EEG-vs-noise test + BH-FDR + LOSO CV on A, B, C v1, D | Colab CPU | ~20–40 min; CV ≤ 1 h or skipped |
+| 5 | **15e** LaBraM on Colab; EEGPT as decided in 5.3. Then 15g and 15h add the E/F rows. Results are cached per representation, so only the new rows are computed. | Colab CPU (+ Mac for F) | E ~15–30 min, including head evaluation (~30–60 min of MLP fits on CPU); F see 5.3 |
+| 6 | **Final** master table, figures, discussion | Colab CPU | ~5–10 min |
+| 7 | **Optional C retrain** + FORCE recompute of everything that depends on C | Colab CPU or Mac | SSL 8–15 epochs ≈ 45–90 min; recompute of P5, 15c, P6, 16b, P7, 17d ≈ 1.5–3 h (those cells are not cached per representation, so they recompute A and B as well) → **over 1 h. Recommend running it on the Mac**, or keeping C v1 and listing the leak as a limitation. |
+
+### 5.5 Before each part
+I report which cells to run, on which runtime, and in what order (never "Run all" when it would trigger the 4b raw re-downloads). Then I stop and wait for the output.
