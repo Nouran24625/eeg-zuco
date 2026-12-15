@@ -10,6 +10,9 @@ As of 2026-12-15, all remaining code is written, tested on synthetic data, and p
 **Rules that keep it safe:**
 - **Never use "Run all."** Cell 4b would start the raw OSF downloads again. Run the cells by name, in the order below.
 - **Every new cell is cached.** If Colab disconnects, open the link again, re-run the setup cells (step 0) and continue: finished pieces are skipped automatically.
+- **Finding a cell by name:** in Colab, press Ctrl+F (Cmd+F on a Mac) and search for the text after `# ===`, for example `# === 15e.`. Or open the Table of contents (the list icon on the left).
+- **Keeping the outputs:** a notebook opened from the GitHub link does not save its outputs. Right after opening it, choose **File → Save a copy in Drive**. Colab opens the copy in a new tab: work in that tab. Next time, open the copy from Drive (`MyDrive/Colab Notebooks/`) rather than the GitHub link, unless the code on GitHub has changed.
+- **Runtime:** every Colab step in this file uses the **CPU** runtime. No step needs a GPU.
 - **Do not change** `FORCE_*` flags, `SPLIT_MODE`, `SUBJECT_SET` or `RUN_FAST`. `RUN_FAST` only affects the already-trained C checkpoint (P4) and the cached P6 seeds; the new cells always use seeds 0, 1, 2.
 - **Times** are estimates for the Colab CPU runtime (torch gets 1 thread there), scaled from Mac measurements by ×1.85. They assume about 10k trials in total and grow linearly with the real count, which 15a prints.
 
@@ -21,7 +24,7 @@ As of 2026-12-15, all remaining code is written, tested on synthetic data, and p
 |---|---|---|---|
 | A | Colab (CPU) | Let the running 15f finish; nothing to do if it has finished | — |
 | B | Mac | Download 3 files from Drive → run `scripts/eegpt_embed_mac.py` → upload 9 files | ~30–45 min (incl. transfers) |
-| C | Colab (CPU) | Setup → 15f re-check → GPU gate → 15a → 15c → 15d → 15e → 15g → 15h → 18 → 15i | ~2.5–3.5 h on the first run |
+| C | Colab (CPU) | Setup → 15f re-check → GPU gate → 15a → 15c → 15d → 15e → 15g → 15h → 18 → 15i | ~3–4 h on the first run (can be split over several sessions) |
 | D | (you) | Read `final_key_numbers_blocked.md`, the master table and the figures; write the report | — |
 
 B and C can overlap: start C (up to 15d) while the Mac script runs, but run **15e only after the B files are uploaded**. Otherwise EEGPT is reported as `[pending]`; you can still add it later, see "Adding EEGPT later".
@@ -41,7 +44,7 @@ In `MyDrive/eeg_project/data/processed_all/`, download these **3 files** one by 
 - `zuco2_sentences.npz`
 - `splits_blocked.json`
 
-Put them in one folder, for example `~/eeg_data/processed_all/`:
+If the browser renames a file (for example `zuco1_sentences (1).npz` because an older copy is in Downloads), rename it back to the exact name above. Put the 3 files in one folder, `~/eeg_data/processed_all/`:
 
 ```bash
 mkdir -p ~/eeg_data/processed_all
@@ -52,22 +55,29 @@ mv ~/Downloads/zuco1_sentences.npz ~/Downloads/zuco2_sentences.npz ~/Downloads/s
 ```
 
 ### B2. Get the code and a Python environment (one time, ~5–10 min)
+Update the repository (it is already at `~/Projects/eeg-zuco` on this Mac):
 
 ```bash
 cd ~/Projects/eeg-zuco && git pull
 ```
 
-(If the repository is not on this Mac yet: `git clone https://github.com/Nouran24625/eeg-zuco.git ~/Projects/eeg-zuco`.)
+(Only if the folder does not exist: `git clone https://github.com/Nouran24625/eeg-zuco.git ~/Projects/eeg-zuco`.)
+
+Create the environment with Anaconda's Python (3.13). The macOS `python3` can be too old (3.9) for braindecode 1.8.1:
 
 ```bash
-python3 -m venv ~/eegpt-venv
+/opt/anaconda3/bin/python3 -m venv ~/eegpt-venv
 ```
 
 ```bash
 ~/eegpt-venv/bin/pip install "braindecode[hub]==1.8.1" torch scipy mne safetensors huggingface_hub
 ```
 
-Python 3.10–3.13 works. If `python3` is older, use `/opt/anaconda3/bin/python3 -m venv ~/eegpt-venv`.
+Check the installed versions. This should print `braindecode 1.8.1` and a torch version:
+
+```bash
+~/eegpt-venv/bin/python -c "import braindecode, torch; print('braindecode', braindecode.__version__, '| torch', torch.__version__, '| mps', torch.backends.mps.is_available())"
+```
 
 ### B3. Run (~15–25 min on an M3 with the Apple GPU (MPS); the EEGPT weights, ~100 MB, download on the first run)
 
@@ -90,7 +100,7 @@ Upload **all 9 files** in `~/eeg_data/eegpt_upload/` to `MyDrive/eeg_project/res
 - `emb_noise_F_ea_zuco1_blocked.npz`, `emb_noise_F_ea_zuco2_blocked.npz`
 - `eegpt_manifest.json`
 
-Wait until Drive shows that the upload has finished before running cell 15e.
+Wait until Drive shows that the upload has finished before running cell 15e. If 15e still says `[pending]` for F although the files are in `results_all/`, Colab's view of Drive is lagging: wait 1–2 minutes and run 15e again.
 
 ---
 
@@ -130,7 +140,7 @@ Run `# === 15e.` and check:
 - The last lines print each representation's shape and mean/sd. A NaN, or an sd of exactly 0, means something is wrong.
 - `RuntimeError: ... trial order differs`: the uploaded F files come from a different `processed_all`. Re-download the 3 files (B1), re-run the Mac script with `--force` and re-upload.
 
-### C3. 15g: linear probes (~45–70 min on the first run)
+### C3. 15g: linear probes (~45–70 min on the first run). Run 15e first in the same session, otherwise E, F and the EA variants are left out
 Run `# === 15g.`.
 
 **Progress lines:**
@@ -144,7 +154,8 @@ Run `# === 15g.`.
 - **sentence length:** compare EEG with `Control: length-only`.
 - **Word level:** compare `EEG` against `Control: fixation measures only` and `EEG + fixation measures`.
 
-### C4. 15h: heads, paired tests, leave-subjects-out CV (~60–90 min on the first run with A–F and the EA variants)
+### C4. 15h: heads, paired tests, leave-subjects-out CV (~1.5 h on the first run with A–F and the EA variants; an estimate, not measured on the real data)
+If the session may not last that long, run it anyway: each finished representation is saved, so after a disconnect you only redo the setup (C0 without 15f, then C1), run 15e, 15g and 15h again (finished pieces load in seconds), and 15h continues where it stopped.
 Run `# === 15h.`.
 
 **Progress lines:**
@@ -162,7 +173,7 @@ If it is too slow, set `RUN_MLP_15H = False` (ridge only, about 3× faster) or `
 
 | Cell | Check |
 |---|---|
-| `# === 18. Phase P8: final tables & figure` | Tables 1–7 (old cells; reads CSVs only) |
+| `# === 18. Phase P8: final tables & figure` | Tables 1–7 (old cells; reads CSVs only). If it raises an error, skip it: 15i does not need it |
 | `# === 15i. Final master table` | Master table printed; `[SAVED] master_table_blocked.csv / .xlsx`; 3–4 figures; the "Key numbers" block. Any `[pending run] <cell>` line names a cell that has not produced its CSV yet |
 
 The discussion markdown under 15i is qualitative. **Every number for the report comes from the Key numbers block** (`results_all/final_key_numbers_blocked.md`) or from the master table. Do not copy numbers from memory.
@@ -190,8 +201,8 @@ If 15e ran before the F files were uploaded:
 ## Troubleshooting
 - **`NameError: ... run cells 15a, 15c, 15d and 15g first`:** a prerequisite cell was not run in this session. Run it (it is cached) and re-run the failing cell.
 - **`FileNotFoundError: ..._words_v2.npz missing: run cell 15f first`:** 15f has not finished for that subject. Run 15f; it resumes.
-- **Out of memory / "session crashed":** reconnect, then run C0 (without 15f) and C1 again, then continue from the cell that crashed. Results finished before the crash are kept.
-- **Colab disconnects during a long cell:** the same procedure. 15e, 15g and 15h save one file per representation, so at most one representation is lost.
+- **Out of memory / "session crashed":** reconnect, then run C0 (without 15f), C1 and 15e again, then continue from the cell that crashed. Results finished before the crash are kept.
+- **Colab disconnects during a long cell:** the same procedure: C0 without 15f, C1, then 15e, 15g and 15h in that order (all cached), up to the cell that was interrupted. 15e, 15g and 15h save one file per representation, so at most one representation is lost.
 - **`wordfreq` install fails in 15g:** run `!pip install wordfreq` in a new cell, then re-run 15g.
 - **To recompute something on purpose:** set that cell's `FORCE_*` flag to `True`, run it, then set the flag back to `False`.
 
