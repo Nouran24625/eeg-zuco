@@ -117,7 +117,7 @@ Open the Colab link. Check that the runtime is **CPU**: Runtime → Change runti
 | `# === 2. Global Configuration Cell` | `[Config Initialized] ... DEVICE=cpu` |
 | `# === 2b. Subject set` | `SUBJECT_SET = all`, results → `.../results_all` |
 | `# === 3. Install Dependencies in Colab` | Ends without an error. If Colab asks to restart the session, restart it, then run 1, 2 and 2b again (not 3) |
-| `# === 15f. Word-level cache v2` | All subjects are `[skip]` (cached), then `[15f DONE] ... not matching: none`. This is the re-check of every saved file with the fixed check |
+| `# === 15f. Word-level cache v2` | `to do: 0`, then `[15f DONE] ... not matching: none | ... all-NaN rows in 4b (no data, ignored): N`. This re-checks every saved file. If a subject is still listed as not matching, note it and continue: 15g does not depend on this check |
 
 Skip cells 4b, 5, 5b, 6, 8–12b: their outputs are already on Drive.
 
@@ -147,7 +147,7 @@ Run `# === 15g.`.
 **Progress lines:**
 - One line per representation: `[zuco1] A: 40 rows (x min, total y min)`.
 - The first time, it also prints `[cached] emb_noise_B_zuco1_blocked.npz`, and the same for C (the noise passes through CBraMod, ~11 min in total).
-- The word level prints `zuco1: N fixated words | train … | val … | test …`. Check that test > 0, and that `zipf==0 (unknown)` is small (a few %).
+- The word level prints `zuco1: N words | not fixated … | fixated without band power … | kept … | missing channel values imputed: x%`, then `zuco1: N fixated words | train … | val … | test …`. If more than a few % of the channel values are imputed, mention it in the report. Check that test > 0, and that `zipf==0 (unknown)` is small (a few %).
 
 **What to check in the final table** (`p5g_summary_blocked.csv`):
 - **subject ID, baseline:** EEG is far above chance for A, B and C (expected, and a nuisance). With *subject-normalized* it falls to chance, or even 0 (this is expected and is explained in the cell's markdown).
