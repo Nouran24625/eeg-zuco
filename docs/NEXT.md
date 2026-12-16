@@ -142,6 +142,8 @@ Run `# === 15e.` and check:
 - `RuntimeError: ... trial order differs`: the uploaded F files come from a different `processed_all`. Re-download the 3 files (B1), re-run the Mac script with `--force` and re-upload.
 
 ### C3. 15g: linear probes (~45–70 min on the first run). Run 15e first in the same session, otherwise E, F and the EA variants are left out
+
+(Since 2026-12-16 the class probes correct for class imbalance. The result files are named `p5g_*_v2_*`, and older pieces are ignored, so 15g recomputes everything once: ~25–30 min.)
 Run `# === 15g.`.
 
 **Progress lines:**
