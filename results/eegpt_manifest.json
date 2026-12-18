@@ -1,0 +1,83 @@
+{
+  "model": "EEGPT (braindecode/eegpt-pretrained), 19 ch x 512 @ 256 Hz, mean over patches",
+  "braindecode": "1.8.1",
+  "torch": "2.15.0",
+  "device": "mps",
+  "machine": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "tensors_loaded": 102,
+  "files": {
+    "emb_F_zuco1.npz": {
+      "shape": [
+        3256,
+        2048
+      ],
+      "minutes": 0.62,
+      "mean": 0.0023812279105186462,
+      "std": 1.0976159572601318
+    },
+    "emb_F_ea_zuco1.npz": {
+      "shape": [
+        3256,
+        2048
+      ],
+      "minutes": 0.65,
+      "mean": 0.004216773901134729,
+      "std": 1.2573683261871338
+    },
+    "emb_noise_F_zuco1_blocked.npz": {
+      "shape": [
+        3256,
+        2048
+      ],
+      "minutes": 1.13,
+      "mean": 0.0029873005114495754,
+      "std": 1.2449785470962524
+    },
+    "emb_noise_F_ea_zuco1_blocked.npz": {
+      "shape": [
+        3256,
+        2048
+      ],
+      "minutes": 1.05,
+      "mean": 0.0029889733996242285,
+      "std": 1.2449942827224731
+    },
+    "emb_F_zuco2.npz": {
+      "shape": [
+        5447,
+        2048
+      ],
+      "minutes": 1.84,
+      "mean": 0.00239890837110579,
+      "std": 1.0978573560714722
+    },
+    "emb_F_ea_zuco2.npz": {
+      "shape": [
+        5447,
+        2048
+      ],
+      "minutes": 1.61,
+      "mean": 0.0043005128391087055,
+      "std": 1.2620619535446167
+    },
+    "emb_noise_F_zuco2_blocked.npz": {
+      "shape": [
+        5447,
+        2048
+      ],
+      "minutes": 1.58,
+      "mean": 0.0029984284192323685,
+      "std": 1.244956135749817
+    },
+    "emb_noise_F_ea_zuco2_blocked.npz": {
+      "shape": [
+        5447,
+        2048
+      ],
+      "minutes": 1.72,
+      "mean": 0.003001623321324587,
+      "std": 1.2450109720230103
+    }
+  },
+  "total_minutes": 10.36
+}

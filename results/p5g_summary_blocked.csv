@@ -1,0 +1,645 @@
+level,task,dataset,representation,pipeline,condition,metric,score,score_sd,chance,p_perm,q_bh,n_test
+sentence,subject ID,zuco1,A: Band-power,baseline,EEG,balanced_acc,0.993,,0.111,0.001,0.004,502
+sentence,subject ID,zuco1,A: Band-power,baseline,Control: shuffled labels,balanced_acc,0.119,0.015,0.111,0.23,,502
+sentence,subject ID,zuco1,A: Band-power,baseline,Control: noise input,balanced_acc,0.102,,0.111,0.738,,502
+sentence,subject ID,zuco1,A: Band-power,baseline,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,A: Band-power,baseline,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,A: Band-power,baseline,EEG,R2,-0.057,,0.0,0.706,1.0,104
+sentence,session position,zuco1,A: Band-power,baseline,Control: shuffled labels,R2,0.005,0.033,0.0,0.041,,104
+sentence,session position,zuco1,A: Band-power,baseline,Control: noise input,R2,0.0,,0.0,0.233,,104
+sentence,session position,zuco1,A: Band-power,baseline,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,A: Band-power,baseline,EEG,R2,-0.02,,0.0,0.429,0.748,104
+sentence,sentence length (words),zuco1,A: Band-power,baseline,Control: shuffled labels,R2,-0.031,0.016,0.0,0.636,,104
+sentence,sentence length (words),zuco1,A: Band-power,baseline,Control: noise input,R2,-0.021,,0.0,0.677,,104
+sentence,sentence length (words),zuco1,A: Band-power,baseline,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,A: Band-power,baseline,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,A: Band-power,subject-normalized,EEG,balanced_acc,0.062,,0.111,1.0,1.0,502
+sentence,subject ID,zuco1,A: Band-power,subject-normalized,Control: shuffled labels,balanced_acc,0.112,0.01,0.111,0.634,,502
+sentence,subject ID,zuco1,A: Band-power,subject-normalized,Control: noise input,balanced_acc,0.004,,0.111,1.0,,502
+sentence,subject ID,zuco1,A: Band-power,subject-normalized,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,A: Band-power,subject-normalized,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,A: Band-power,subject-normalized,EEG,R2,-0.02,,0.0,0.448,0.748,104
+sentence,session position,zuco1,A: Band-power,subject-normalized,Control: shuffled labels,R2,0.013,0.024,0.0,0.034,,104
+sentence,session position,zuco1,A: Band-power,subject-normalized,Control: noise input,R2,0.0,,0.0,0.239,,104
+sentence,session position,zuco1,A: Band-power,subject-normalized,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,A: Band-power,subject-normalized,EEG,R2,-0.018,,0.0,0.289,0.537,104
+sentence,sentence length (words),zuco1,A: Band-power,subject-normalized,Control: shuffled labels,R2,-0.038,0.027,0.0,0.602,,104
+sentence,sentence length (words),zuco1,A: Band-power,subject-normalized,Control: noise input,R2,-0.021,,0.0,0.689,,104
+sentence,sentence length (words),zuco1,A: Band-power,subject-normalized,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,A: Band-power,subject-normalized,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,B: Frozen CBraMod,baseline,EEG,balanced_acc,0.76,,0.111,0.001,0.004,502
+sentence,subject ID,zuco1,B: Frozen CBraMod,baseline,Control: shuffled labels,balanced_acc,0.121,0.027,0.111,0.087,,502
+sentence,subject ID,zuco1,B: Frozen CBraMod,baseline,Control: noise input,balanced_acc,0.124,,0.111,0.179,,502
+sentence,subject ID,zuco1,B: Frozen CBraMod,baseline,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,B: Frozen CBraMod,baseline,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,B: Frozen CBraMod,baseline,EEG,R2,0.021,,0.0,0.072,0.186,104
+sentence,session position,zuco1,B: Frozen CBraMod,baseline,Control: shuffled labels,R2,-0.008,0.013,0.0,0.463,,104
+sentence,session position,zuco1,B: Frozen CBraMod,baseline,Control: noise input,R2,-0.017,,0.0,0.928,,104
+sentence,session position,zuco1,B: Frozen CBraMod,baseline,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,B: Frozen CBraMod,baseline,EEG,R2,-0.044,,0.0,0.789,1.0,104
+sentence,sentence length (words),zuco1,B: Frozen CBraMod,baseline,Control: shuffled labels,R2,-0.022,0.001,0.0,0.593,,104
+sentence,sentence length (words),zuco1,B: Frozen CBraMod,baseline,Control: noise input,R2,-0.02,,0.0,0.341,,104
+sentence,sentence length (words),zuco1,B: Frozen CBraMod,baseline,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,B: Frozen CBraMod,baseline,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,B: Frozen CBraMod,subject-normalized,EEG,balanced_acc,0.006,,0.111,1.0,1.0,502
+sentence,subject ID,zuco1,B: Frozen CBraMod,subject-normalized,Control: shuffled labels,balanced_acc,0.122,0.004,0.111,0.26,,502
+sentence,subject ID,zuco1,B: Frozen CBraMod,subject-normalized,Control: noise input,balanced_acc,0.002,,0.111,1.0,,502
+sentence,subject ID,zuco1,B: Frozen CBraMod,subject-normalized,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,B: Frozen CBraMod,subject-normalized,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,B: Frozen CBraMod,subject-normalized,EEG,R2,0.028,,0.0,0.049,0.137,104
+sentence,session position,zuco1,B: Frozen CBraMod,subject-normalized,Control: shuffled labels,R2,-0.002,0.004,0.0,0.386,,104
+sentence,session position,zuco1,B: Frozen CBraMod,subject-normalized,Control: noise input,R2,-0.017,,0.0,0.933,,104
+sentence,session position,zuco1,B: Frozen CBraMod,subject-normalized,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,B: Frozen CBraMod,subject-normalized,EEG,R2,-0.039,,0.0,0.766,1.0,104
+sentence,sentence length (words),zuco1,B: Frozen CBraMod,subject-normalized,Control: shuffled labels,R2,-0.023,0.003,0.0,0.646,,104
+sentence,sentence length (words),zuco1,B: Frozen CBraMod,subject-normalized,Control: noise input,R2,-0.02,,0.0,0.321,,104
+sentence,sentence length (words),zuco1,B: Frozen CBraMod,subject-normalized,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,B: Frozen CBraMod,subject-normalized,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,C: SSL-fine-tuned CBraMod,baseline,EEG,balanced_acc,0.81,,0.111,0.001,0.004,502
+sentence,subject ID,zuco1,C: SSL-fine-tuned CBraMod,baseline,Control: shuffled labels,balanced_acc,0.095,0.01,0.111,0.867,,502
+sentence,subject ID,zuco1,C: SSL-fine-tuned CBraMod,baseline,Control: noise input,balanced_acc,0.119,,0.111,0.316,,502
+sentence,subject ID,zuco1,C: SSL-fine-tuned CBraMod,baseline,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,C: SSL-fine-tuned CBraMod,baseline,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,C: SSL-fine-tuned CBraMod,baseline,EEG,R2,0.076,,0.0,0.003,0.012,104
+sentence,session position,zuco1,C: SSL-fine-tuned CBraMod,baseline,Control: shuffled labels,R2,-0.003,0.004,0.0,0.723,,104
+sentence,session position,zuco1,C: SSL-fine-tuned CBraMod,baseline,Control: noise input,R2,-0.001,,0.0,0.623,,104
+sentence,session position,zuco1,C: SSL-fine-tuned CBraMod,baseline,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,C: SSL-fine-tuned CBraMod,baseline,EEG,R2,-0.026,,0.0,0.675,1.0,104
+sentence,sentence length (words),zuco1,C: SSL-fine-tuned CBraMod,baseline,Control: shuffled labels,R2,-0.024,0.005,0.0,0.292,,104
+sentence,sentence length (words),zuco1,C: SSL-fine-tuned CBraMod,baseline,Control: noise input,R2,-0.011,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,C: SSL-fine-tuned CBraMod,baseline,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,C: SSL-fine-tuned CBraMod,baseline,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,EEG,balanced_acc,0.058,,0.111,1.0,1.0,502
+sentence,subject ID,zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,Control: shuffled labels,balanced_acc,0.116,0.025,0.111,0.332,,502
+sentence,subject ID,zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,Control: noise input,balanced_acc,0.018,,0.111,1.0,,502
+sentence,subject ID,zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,EEG,R2,0.098,,0.0,0.001,0.004,104
+sentence,session position,zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,Control: shuffled labels,R2,-0.003,0.005,0.0,0.707,,104
+sentence,session position,zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,Control: noise input,R2,-0.001,,0.0,0.629,,104
+sentence,session position,zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,EEG,R2,-0.032,,0.0,0.767,1.0,104
+sentence,sentence length (words),zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,Control: shuffled labels,R2,-0.022,0.003,0.0,0.3,,104
+sentence,sentence length (words),zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,Control: noise input,R2,-0.011,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,C: SSL-fine-tuned CBraMod,subject-normalized,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,D: Word-level fixation EEG,baseline,EEG,balanced_acc,1.0,,0.111,0.001,0.004,502
+sentence,subject ID,zuco1,D: Word-level fixation EEG,baseline,Control: shuffled labels,balanced_acc,0.103,0.02,0.111,0.89,,502
+sentence,subject ID,zuco1,D: Word-level fixation EEG,baseline,Control: noise input,balanced_acc,0.109,,0.111,0.51,,502
+sentence,subject ID,zuco1,D: Word-level fixation EEG,baseline,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,D: Word-level fixation EEG,baseline,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,D: Word-level fixation EEG,baseline,EEG,R2,-0.016,,0.0,0.11,0.25,104
+sentence,session position,zuco1,D: Word-level fixation EEG,baseline,Control: shuffled labels,R2,0.004,0.016,0.0,0.074,,104
+sentence,session position,zuco1,D: Word-level fixation EEG,baseline,Control: noise input,R2,-0.0,,0.0,0.864,,104
+sentence,session position,zuco1,D: Word-level fixation EEG,baseline,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,D: Word-level fixation EEG,baseline,EEG,R2,0.006,,0.0,0.052,0.14,104
+sentence,sentence length (words),zuco1,D: Word-level fixation EEG,baseline,Control: shuffled labels,R2,-0.025,0.008,0.0,0.535,,104
+sentence,sentence length (words),zuco1,D: Word-level fixation EEG,baseline,Control: noise input,R2,-0.021,,0.0,0.448,,104
+sentence,sentence length (words),zuco1,D: Word-level fixation EEG,baseline,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,D: Word-level fixation EEG,baseline,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,D: Word-level fixation EEG,subject-normalized,EEG,balanced_acc,0.152,,0.111,0.003,0.012,502
+sentence,subject ID,zuco1,D: Word-level fixation EEG,subject-normalized,Control: shuffled labels,balanced_acc,0.109,0.006,0.111,0.595,,502
+sentence,subject ID,zuco1,D: Word-level fixation EEG,subject-normalized,Control: noise input,balanced_acc,0.004,,0.111,1.0,,502
+sentence,subject ID,zuco1,D: Word-level fixation EEG,subject-normalized,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,D: Word-level fixation EEG,subject-normalized,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,D: Word-level fixation EEG,subject-normalized,EEG,R2,-0.329,,0.0,0.025,0.082,104
+sentence,session position,zuco1,D: Word-level fixation EEG,subject-normalized,Control: shuffled labels,R2,-0.097,0.218,0.0,0.224,,104
+sentence,session position,zuco1,D: Word-level fixation EEG,subject-normalized,Control: noise input,R2,-0.0,,0.0,0.857,,104
+sentence,session position,zuco1,D: Word-level fixation EEG,subject-normalized,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,D: Word-level fixation EEG,subject-normalized,EEG,R2,-0.004,,0.0,0.026,0.084,104
+sentence,sentence length (words),zuco1,D: Word-level fixation EEG,subject-normalized,Control: shuffled labels,R2,-0.019,0.004,0.0,0.255,,104
+sentence,sentence length (words),zuco1,D: Word-level fixation EEG,subject-normalized,Control: noise input,R2,-0.021,,0.0,0.425,,104
+sentence,sentence length (words),zuco1,D: Word-level fixation EEG,subject-normalized,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,D: Word-level fixation EEG,subject-normalized,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,E: Frozen LaBraM,baseline,EEG,balanced_acc,0.968,,0.111,0.001,0.004,502
+sentence,subject ID,zuco1,E: Frozen LaBraM,baseline,Control: shuffled labels,balanced_acc,0.103,0.006,0.111,0.637,,502
+sentence,subject ID,zuco1,E: Frozen LaBraM,baseline,Control: noise input,balanced_acc,0.099,,0.111,0.819,,502
+sentence,subject ID,zuco1,E: Frozen LaBraM,baseline,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,E: Frozen LaBraM,baseline,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,E: Frozen LaBraM,baseline,EEG,R2,0.003,,0.0,0.311,0.57,104
+sentence,session position,zuco1,E: Frozen LaBraM,baseline,Control: shuffled labels,R2,0.009,0.018,0.0,0.673,,104
+sentence,session position,zuco1,E: Frozen LaBraM,baseline,Control: noise input,R2,-0.002,,0.0,0.944,,104
+sentence,session position,zuco1,E: Frozen LaBraM,baseline,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,E: Frozen LaBraM,baseline,EEG,R2,-0.021,,0.0,0.153,0.331,104
+sentence,sentence length (words),zuco1,E: Frozen LaBraM,baseline,Control: shuffled labels,R2,-0.024,0.002,0.0,0.9,,104
+sentence,sentence length (words),zuco1,E: Frozen LaBraM,baseline,Control: noise input,R2,-0.023,,0.0,0.917,,104
+sentence,sentence length (words),zuco1,E: Frozen LaBraM,baseline,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,E: Frozen LaBraM,baseline,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,E: Frozen LaBraM,subject-normalized,EEG,balanced_acc,0.011,,0.111,1.0,1.0,502
+sentence,subject ID,zuco1,E: Frozen LaBraM,subject-normalized,Control: shuffled labels,balanced_acc,0.121,0.014,0.111,0.434,,502
+sentence,subject ID,zuco1,E: Frozen LaBraM,subject-normalized,Control: noise input,balanced_acc,0.0,,0.111,1.0,,502
+sentence,subject ID,zuco1,E: Frozen LaBraM,subject-normalized,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,E: Frozen LaBraM,subject-normalized,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,E: Frozen LaBraM,subject-normalized,EEG,R2,0.004,,0.0,0.287,0.537,104
+sentence,session position,zuco1,E: Frozen LaBraM,subject-normalized,Control: shuffled labels,R2,0.009,0.017,0.0,0.597,,104
+sentence,session position,zuco1,E: Frozen LaBraM,subject-normalized,Control: noise input,R2,-0.002,,0.0,0.94,,104
+sentence,session position,zuco1,E: Frozen LaBraM,subject-normalized,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,E: Frozen LaBraM,subject-normalized,EEG,R2,-0.019,,0.0,0.121,0.266,104
+sentence,sentence length (words),zuco1,E: Frozen LaBraM,subject-normalized,Control: shuffled labels,R2,-0.027,0.003,0.0,0.902,,104
+sentence,sentence length (words),zuco1,E: Frozen LaBraM,subject-normalized,Control: noise input,R2,-0.023,,0.0,0.923,,104
+sentence,sentence length (words),zuco1,E: Frozen LaBraM,subject-normalized,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,E: Frozen LaBraM,subject-normalized,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,E_ea: LaBraM + EA,baseline,EEG,balanced_acc,0.708,,0.111,0.001,0.004,502
+sentence,subject ID,zuco1,E_ea: LaBraM + EA,baseline,Control: shuffled labels,balanced_acc,0.117,0.029,0.111,0.764,,502
+sentence,subject ID,zuco1,E_ea: LaBraM + EA,baseline,Control: noise input,balanced_acc,0.116,,0.111,0.33,,502
+sentence,subject ID,zuco1,E_ea: LaBraM + EA,baseline,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,E_ea: LaBraM + EA,baseline,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,E_ea: LaBraM + EA,baseline,EEG,R2,0.0,,0.0,0.441,0.748,104
+sentence,session position,zuco1,E_ea: LaBraM + EA,baseline,Control: shuffled labels,R2,0.0,0.002,0.0,0.58,,104
+sentence,session position,zuco1,E_ea: LaBraM + EA,baseline,Control: noise input,R2,-0.002,,0.0,0.946,,104
+sentence,session position,zuco1,E_ea: LaBraM + EA,baseline,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,E_ea: LaBraM + EA,baseline,EEG,R2,-0.019,,0.0,0.036,0.105,104
+sentence,sentence length (words),zuco1,E_ea: LaBraM + EA,baseline,Control: shuffled labels,R2,-0.02,0.004,0.0,0.786,,104
+sentence,sentence length (words),zuco1,E_ea: LaBraM + EA,baseline,Control: noise input,R2,-0.023,,0.0,0.913,,104
+sentence,sentence length (words),zuco1,E_ea: LaBraM + EA,baseline,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,E_ea: LaBraM + EA,baseline,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,E_ea: LaBraM + EA,subject-normalized,EEG,balanced_acc,0.011,,0.111,1.0,1.0,502
+sentence,subject ID,zuco1,E_ea: LaBraM + EA,subject-normalized,Control: shuffled labels,balanced_acc,0.119,0.004,0.111,0.33,,502
+sentence,subject ID,zuco1,E_ea: LaBraM + EA,subject-normalized,Control: noise input,balanced_acc,0.0,,0.111,1.0,,502
+sentence,subject ID,zuco1,E_ea: LaBraM + EA,subject-normalized,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,E_ea: LaBraM + EA,subject-normalized,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,E_ea: LaBraM + EA,subject-normalized,EEG,R2,-0.0,,0.0,0.48,0.791,104
+sentence,session position,zuco1,E_ea: LaBraM + EA,subject-normalized,Control: shuffled labels,R2,0.0,0.002,0.0,0.635,,104
+sentence,session position,zuco1,E_ea: LaBraM + EA,subject-normalized,Control: noise input,R2,-0.002,,0.0,0.942,,104
+sentence,session position,zuco1,E_ea: LaBraM + EA,subject-normalized,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,E_ea: LaBraM + EA,subject-normalized,EEG,R2,-0.018,,0.0,0.039,0.112,104
+sentence,sentence length (words),zuco1,E_ea: LaBraM + EA,subject-normalized,Control: shuffled labels,R2,-0.022,0.005,0.0,0.825,,104
+sentence,sentence length (words),zuco1,E_ea: LaBraM + EA,subject-normalized,Control: noise input,R2,-0.023,,0.0,0.916,,104
+sentence,sentence length (words),zuco1,E_ea: LaBraM + EA,subject-normalized,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,E_ea: LaBraM + EA,subject-normalized,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,A_ea: Band-power + EA,baseline,EEG,balanced_acc,0.976,,0.111,0.001,0.004,502
+sentence,subject ID,zuco1,A_ea: Band-power + EA,baseline,Control: shuffled labels,balanced_acc,0.1,0.023,0.111,0.95,,502
+sentence,subject ID,zuco1,A_ea: Band-power + EA,baseline,Control: noise input,balanced_acc,0.098,,0.111,0.839,,502
+sentence,subject ID,zuco1,A_ea: Band-power + EA,baseline,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,A_ea: Band-power + EA,baseline,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,A_ea: Band-power + EA,baseline,EEG,R2,0.109,,0.0,0.001,0.004,104
+sentence,session position,zuco1,A_ea: Band-power + EA,baseline,Control: shuffled labels,R2,-0.0,0.001,0.0,1.0,,104
+sentence,session position,zuco1,A_ea: Band-power + EA,baseline,Control: noise input,R2,0.0,,0.0,0.225,,104
+sentence,session position,zuco1,A_ea: Band-power + EA,baseline,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,A_ea: Band-power + EA,baseline,EEG,R2,-0.02,,0.0,0.318,0.574,104
+sentence,sentence length (words),zuco1,A_ea: Band-power + EA,baseline,Control: shuffled labels,R2,-0.024,0.013,0.0,0.538,,104
+sentence,sentence length (words),zuco1,A_ea: Band-power + EA,baseline,Control: noise input,R2,-0.021,,0.0,0.693,,104
+sentence,sentence length (words),zuco1,A_ea: Band-power + EA,baseline,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,A_ea: Band-power + EA,baseline,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,A_ea: Band-power + EA,subject-normalized,EEG,balanced_acc,0.129,,0.111,0.091,0.222,502
+sentence,subject ID,zuco1,A_ea: Band-power + EA,subject-normalized,Control: shuffled labels,balanced_acc,0.098,0.024,0.111,0.901,,502
+sentence,subject ID,zuco1,A_ea: Band-power + EA,subject-normalized,Control: noise input,balanced_acc,0.004,,0.111,1.0,,502
+sentence,subject ID,zuco1,A_ea: Band-power + EA,subject-normalized,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,A_ea: Band-power + EA,subject-normalized,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,A_ea: Band-power + EA,subject-normalized,EEG,R2,0.156,,0.0,0.001,0.004,104
+sentence,session position,zuco1,A_ea: Band-power + EA,subject-normalized,Control: shuffled labels,R2,0.0,0.004,0.0,0.999,,104
+sentence,session position,zuco1,A_ea: Band-power + EA,subject-normalized,Control: noise input,R2,0.0,,0.0,0.237,,104
+sentence,session position,zuco1,A_ea: Band-power + EA,subject-normalized,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,A_ea: Band-power + EA,subject-normalized,EEG,R2,-0.021,,0.0,0.246,0.484,104
+sentence,sentence length (words),zuco1,A_ea: Band-power + EA,subject-normalized,Control: shuffled labels,R2,-0.024,0.008,0.0,0.599,,104
+sentence,sentence length (words),zuco1,A_ea: Band-power + EA,subject-normalized,Control: noise input,R2,-0.021,,0.0,0.707,,104
+sentence,sentence length (words),zuco1,A_ea: Band-power + EA,subject-normalized,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,A_ea: Band-power + EA,subject-normalized,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,B_ea: Frozen CBraMod + EA,baseline,EEG,balanced_acc,0.583,,0.111,0.001,0.004,502
+sentence,subject ID,zuco1,B_ea: Frozen CBraMod + EA,baseline,Control: shuffled labels,balanced_acc,0.105,0.007,0.111,0.678,,502
+sentence,subject ID,zuco1,B_ea: Frozen CBraMod + EA,baseline,Control: noise input,balanced_acc,0.127,,0.111,0.13,,502
+sentence,subject ID,zuco1,B_ea: Frozen CBraMod + EA,baseline,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,B_ea: Frozen CBraMod + EA,baseline,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,B_ea: Frozen CBraMod + EA,baseline,EEG,R2,0.021,,0.0,0.053,0.14,104
+sentence,session position,zuco1,B_ea: Frozen CBraMod + EA,baseline,Control: shuffled labels,R2,-0.001,0.002,0.0,0.794,,104
+sentence,session position,zuco1,B_ea: Frozen CBraMod + EA,baseline,Control: noise input,R2,-0.018,,0.0,0.945,,104
+sentence,session position,zuco1,B_ea: Frozen CBraMod + EA,baseline,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,B_ea: Frozen CBraMod + EA,baseline,EEG,R2,-0.041,,0.0,0.902,1.0,104
+sentence,sentence length (words),zuco1,B_ea: Frozen CBraMod + EA,baseline,Control: shuffled labels,R2,-0.019,0.003,0.0,0.373,,104
+sentence,sentence length (words),zuco1,B_ea: Frozen CBraMod + EA,baseline,Control: noise input,R2,-0.02,,0.0,0.349,,104
+sentence,sentence length (words),zuco1,B_ea: Frozen CBraMod + EA,baseline,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,B_ea: Frozen CBraMod + EA,baseline,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,EEG,balanced_acc,0.004,,0.111,1.0,1.0,502
+sentence,subject ID,zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,Control: shuffled labels,balanced_acc,0.105,0.001,0.111,0.687,,502
+sentence,subject ID,zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,Control: noise input,balanced_acc,0.002,,0.111,1.0,,502
+sentence,subject ID,zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,EEG,R2,0.024,,0.0,0.021,0.073,104
+sentence,session position,zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,Control: shuffled labels,R2,-0.001,0.002,0.0,0.694,,104
+sentence,session position,zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,Control: noise input,R2,-0.018,,0.0,0.949,,104
+sentence,session position,zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,EEG,R2,-0.043,,0.0,0.937,1.0,104
+sentence,sentence length (words),zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,Control: shuffled labels,R2,-0.02,0.001,0.0,0.341,,104
+sentence,sentence length (words),zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,Control: noise input,R2,-0.02,,0.0,0.338,,104
+sentence,sentence length (words),zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,B_ea: Frozen CBraMod + EA,subject-normalized,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,F: Frozen EEGPT,baseline,EEG,balanced_acc,0.796,,0.111,0.001,0.004,502
+sentence,subject ID,zuco1,F: Frozen EEGPT,baseline,Control: shuffled labels,balanced_acc,0.107,0.018,0.111,0.786,,502
+sentence,subject ID,zuco1,F: Frozen EEGPT,baseline,Control: noise input,balanced_acc,0.116,,0.111,0.373,,502
+sentence,subject ID,zuco1,F: Frozen EEGPT,baseline,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,F: Frozen EEGPT,baseline,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,F: Frozen EEGPT,baseline,EEG,R2,0.011,,0.0,0.024,0.081,104
+sentence,session position,zuco1,F: Frozen EEGPT,baseline,Control: shuffled labels,R2,0.008,0.017,0.0,0.017,,104
+sentence,session position,zuco1,F: Frozen EEGPT,baseline,Control: noise input,R2,0.0,,0.0,0.429,,104
+sentence,session position,zuco1,F: Frozen EEGPT,baseline,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,F: Frozen EEGPT,baseline,EEG,R2,-0.014,,0.0,0.444,0.748,104
+sentence,sentence length (words),zuco1,F: Frozen EEGPT,baseline,Control: shuffled labels,R2,-0.029,0.017,0.0,0.599,,104
+sentence,sentence length (words),zuco1,F: Frozen EEGPT,baseline,Control: noise input,R2,-0.018,,0.0,0.301,,104
+sentence,sentence length (words),zuco1,F: Frozen EEGPT,baseline,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,F: Frozen EEGPT,baseline,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,F: Frozen EEGPT,subject-normalized,EEG,balanced_acc,0.045,,0.111,1.0,1.0,502
+sentence,subject ID,zuco1,F: Frozen EEGPT,subject-normalized,Control: shuffled labels,balanced_acc,0.116,0.01,0.111,0.481,,502
+sentence,subject ID,zuco1,F: Frozen EEGPT,subject-normalized,Control: noise input,balanced_acc,0.032,,0.111,1.0,,502
+sentence,subject ID,zuco1,F: Frozen EEGPT,subject-normalized,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,F: Frozen EEGPT,subject-normalized,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,F: Frozen EEGPT,subject-normalized,EEG,R2,0.092,,0.0,0.004,0.016,104
+sentence,session position,zuco1,F: Frozen EEGPT,subject-normalized,Control: shuffled labels,R2,0.003,0.012,0.0,0.097,,104
+sentence,session position,zuco1,F: Frozen EEGPT,subject-normalized,Control: noise input,R2,0.0,,0.0,0.436,,104
+sentence,session position,zuco1,F: Frozen EEGPT,subject-normalized,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,F: Frozen EEGPT,subject-normalized,EEG,R2,-0.036,,0.0,0.49,0.798,104
+sentence,sentence length (words),zuco1,F: Frozen EEGPT,subject-normalized,Control: shuffled labels,R2,-0.018,0.007,0.0,0.472,,104
+sentence,sentence length (words),zuco1,F: Frozen EEGPT,subject-normalized,Control: noise input,R2,-0.017,,0.0,0.29,,104
+sentence,sentence length (words),zuco1,F: Frozen EEGPT,subject-normalized,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,F: Frozen EEGPT,subject-normalized,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,F_ea: EEGPT + EA,baseline,EEG,balanced_acc,0.778,,0.111,0.001,0.004,502
+sentence,subject ID,zuco1,F_ea: EEGPT + EA,baseline,Control: shuffled labels,balanced_acc,0.108,0.015,0.111,0.792,,502
+sentence,subject ID,zuco1,F_ea: EEGPT + EA,baseline,Control: noise input,balanced_acc,0.12,,0.111,0.27,,502
+sentence,subject ID,zuco1,F_ea: EEGPT + EA,baseline,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,F_ea: EEGPT + EA,baseline,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,F_ea: EEGPT + EA,baseline,EEG,R2,0.003,,0.0,0.01,0.039,104
+sentence,session position,zuco1,F_ea: EEGPT + EA,baseline,Control: shuffled labels,R2,-0.01,0.024,0.0,0.16,,104
+sentence,session position,zuco1,F_ea: EEGPT + EA,baseline,Control: noise input,R2,0.0,,0.0,0.424,,104
+sentence,session position,zuco1,F_ea: EEGPT + EA,baseline,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,F_ea: EEGPT + EA,baseline,EEG,R2,-0.097,,0.0,0.877,1.0,104
+sentence,sentence length (words),zuco1,F_ea: EEGPT + EA,baseline,Control: shuffled labels,R2,-0.037,0.03,0.0,0.54,,104
+sentence,sentence length (words),zuco1,F_ea: EEGPT + EA,baseline,Control: noise input,R2,-0.018,,0.0,0.314,,104
+sentence,sentence length (words),zuco1,F_ea: EEGPT + EA,baseline,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,F_ea: EEGPT + EA,baseline,Control: trial position,R2,-0.028,,0.0,0.511,,104
+sentence,subject ID,zuco1,F_ea: EEGPT + EA,subject-normalized,EEG,balanced_acc,0.042,,0.111,1.0,1.0,502
+sentence,subject ID,zuco1,F_ea: EEGPT + EA,subject-normalized,Control: shuffled labels,balanced_acc,0.102,0.015,0.111,0.701,,502
+sentence,subject ID,zuco1,F_ea: EEGPT + EA,subject-normalized,Control: noise input,balanced_acc,0.032,,0.111,1.0,,502
+sentence,subject ID,zuco1,F_ea: EEGPT + EA,subject-normalized,Control: length-only,balanced_acc,0.209,,0.111,0.001,,502
+sentence,subject ID,zuco1,F_ea: EEGPT + EA,subject-normalized,Control: trial position,balanced_acc,0.114,,0.111,0.426,,502
+sentence,session position,zuco1,F_ea: EEGPT + EA,subject-normalized,EEG,R2,0.152,,0.0,0.001,0.004,104
+sentence,session position,zuco1,F_ea: EEGPT + EA,subject-normalized,Control: shuffled labels,R2,-0.003,0.007,0.0,0.458,,104
+sentence,session position,zuco1,F_ea: EEGPT + EA,subject-normalized,Control: noise input,R2,0.0,,0.0,0.434,,104
+sentence,session position,zuco1,F_ea: EEGPT + EA,subject-normalized,Control: length-only,R2,0.009,,0.0,0.167,,104
+sentence,sentence length (words),zuco1,F_ea: EEGPT + EA,subject-normalized,EEG,R2,-0.159,,0.0,0.892,1.0,104
+sentence,sentence length (words),zuco1,F_ea: EEGPT + EA,subject-normalized,Control: shuffled labels,R2,-0.04,0.033,0.0,0.697,,104
+sentence,sentence length (words),zuco1,F_ea: EEGPT + EA,subject-normalized,Control: noise input,R2,-0.018,,0.0,0.292,,104
+sentence,sentence length (words),zuco1,F_ea: EEGPT + EA,subject-normalized,Control: length-only,R2,0.465,,0.0,0.001,,104
+sentence,sentence length (words),zuco1,F_ea: EEGPT + EA,subject-normalized,Control: trial position,R2,-0.028,,0.0,0.511,,104
+word,content vs function word,zuco1,D-word: fixation-locked band power,baseline,EEG,balanced_acc,0.518,,0.5,0.09,0.222,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,baseline,Control: shuffled labels,balanced_acc,0.503,0.005,0.5,0.452,,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,baseline,Control: noise input,balanced_acc,0.506,,0.5,0.339,,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,baseline,Control: fixation measures only,balanced_acc,0.618,,0.5,0.001,,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,baseline,EEG + fixation measures,balanced_acc,0.651,,0.5,0.001,,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,baseline,Control: length-only,balanced_acc,0.524,,0.5,0.037,,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,baseline,Control: trial position,balanced_acc,0.525,,0.5,0.036,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,baseline,EEG,R2,-0.011,,0.0,0.015,0.055,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,baseline,Control: shuffled labels,R2,-0.003,0.003,0.0,0.479,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,baseline,Control: noise input,R2,-0.001,,0.0,0.786,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,baseline,Control: fixation measures only,R2,0.112,,0.0,0.001,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,baseline,EEG + fixation measures,R2,0.096,,0.0,0.001,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,baseline,Control: length-only,R2,0.006,,0.0,0.001,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,baseline,Control: trial position,R2,-0.001,,0.0,0.299,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,baseline,EEG,R2,0.002,,0.0,0.001,0.004,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,baseline,Control: shuffled labels,R2,-0.0,0.002,0.0,0.027,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,baseline,Control: noise input,R2,-0.0,,0.0,0.32,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,baseline,Control: fixation measures only,R2,0.149,,0.0,0.001,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,baseline,EEG + fixation measures,R2,0.158,,0.0,0.001,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,baseline,Control: length-only,R2,-0.008,,0.0,0.986,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,baseline,Control: trial position,R2,-0.0,,0.0,0.13,,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,subject-normalized,EEG,balanced_acc,0.511,,0.5,0.232,0.464,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,subject-normalized,Control: shuffled labels,balanced_acc,0.489,0.014,0.5,0.815,,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,subject-normalized,Control: noise input,balanced_acc,0.506,,0.5,0.339,,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,subject-normalized,Control: fixation measures only,balanced_acc,0.618,,0.5,0.001,,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,subject-normalized,EEG + fixation measures,balanced_acc,0.636,,0.5,0.001,,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,subject-normalized,Control: length-only,balanced_acc,0.524,,0.5,0.037,,1647
+word,content vs function word,zuco1,D-word: fixation-locked band power,subject-normalized,Control: trial position,balanced_acc,0.525,,0.5,0.036,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,subject-normalized,EEG,R2,0.005,,0.0,0.001,0.004,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,subject-normalized,Control: shuffled labels,R2,-0.001,0.001,0.0,0.279,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,subject-normalized,Control: noise input,R2,-0.001,,0.0,0.786,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,subject-normalized,Control: fixation measures only,R2,0.112,,0.0,0.001,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,subject-normalized,EEG + fixation measures,R2,0.1,,0.0,0.001,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,subject-normalized,Control: length-only,R2,0.006,,0.0,0.001,,1647
+word,word length (letters),zuco1,D-word: fixation-locked band power,subject-normalized,Control: trial position,R2,-0.001,,0.0,0.299,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,subject-normalized,EEG,R2,0.004,,0.0,0.001,0.004,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,subject-normalized,Control: shuffled labels,R2,-0.0,0.002,0.0,0.081,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,subject-normalized,Control: noise input,R2,-0.0,,0.0,0.32,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,subject-normalized,Control: fixation measures only,R2,0.149,,0.0,0.001,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,subject-normalized,EEG + fixation measures,R2,0.143,,0.0,0.001,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,subject-normalized,Control: length-only,R2,-0.008,,0.0,0.986,,1647
+word,word frequency (Zipf),zuco1,D-word: fixation-locked band power,subject-normalized,Control: trial position,R2,-0.0,,0.0,0.13,,1647
+sentence,subject ID,zuco2,A: Band-power,baseline,EEG,balanced_acc,0.964,,0.062,0.001,0.004,971
+sentence,subject ID,zuco2,A: Band-power,baseline,Control: shuffled labels,balanced_acc,0.06,0.01,0.062,0.7,,971
+sentence,subject ID,zuco2,A: Band-power,baseline,Control: noise input,balanced_acc,0.062,,0.062,0.539,,971
+sentence,subject ID,zuco2,A: Band-power,baseline,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,A: Band-power,baseline,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,A: Band-power,baseline,EEG,R2,-0.21,,0.0,0.995,1.0,51
+sentence,session position,zuco2,A: Band-power,baseline,Control: shuffled labels,R2,0.022,0.055,0.0,0.571,,51
+sentence,session position,zuco2,A: Band-power,baseline,Control: noise input,R2,-0.01,,0.0,0.09,,51
+sentence,session position,zuco2,A: Band-power,baseline,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,A: Band-power,baseline,EEG,R2,-0.211,,0.0,0.448,0.748,51
+sentence,sentence length (words),zuco2,A: Band-power,baseline,Control: shuffled labels,R2,-0.17,0.053,0.0,0.489,,51
+sentence,sentence length (words),zuco2,A: Band-power,baseline,Control: noise input,R2,-0.209,,0.0,0.537,,51
+sentence,sentence length (words),zuco2,A: Band-power,baseline,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,A: Band-power,baseline,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,A: Band-power,subject-normalized,EEG,balanced_acc,0.017,,0.062,1.0,1.0,971
+sentence,subject ID,zuco2,A: Band-power,subject-normalized,Control: shuffled labels,balanced_acc,0.054,0.008,0.062,0.908,,971
+sentence,subject ID,zuco2,A: Band-power,subject-normalized,Control: noise input,balanced_acc,0.0,,0.062,1.0,,971
+sentence,subject ID,zuco2,A: Band-power,subject-normalized,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,A: Band-power,subject-normalized,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,A: Band-power,subject-normalized,EEG,R2,-0.026,,0.0,0.735,1.0,51
+sentence,session position,zuco2,A: Band-power,subject-normalized,Control: shuffled labels,R2,0.016,0.048,0.0,0.595,,51
+sentence,session position,zuco2,A: Band-power,subject-normalized,Control: noise input,R2,-0.01,,0.0,0.111,,51
+sentence,session position,zuco2,A: Band-power,subject-normalized,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,A: Band-power,subject-normalized,EEG,R2,-0.237,,0.0,0.65,0.998,51
+sentence,sentence length (words),zuco2,A: Band-power,subject-normalized,Control: shuffled labels,R2,-0.196,0.023,0.0,0.439,,51
+sentence,sentence length (words),zuco2,A: Band-power,subject-normalized,Control: noise input,R2,-0.21,,0.0,0.557,,51
+sentence,sentence length (words),zuco2,A: Band-power,subject-normalized,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,A: Band-power,subject-normalized,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,B: Frozen CBraMod,baseline,EEG,balanced_acc,0.855,,0.062,0.001,0.004,971
+sentence,subject ID,zuco2,B: Frozen CBraMod,baseline,Control: shuffled labels,balanced_acc,0.056,0.007,0.062,0.688,,971
+sentence,subject ID,zuco2,B: Frozen CBraMod,baseline,Control: noise input,balanced_acc,0.072,,0.062,0.113,,971
+sentence,subject ID,zuco2,B: Frozen CBraMod,baseline,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,B: Frozen CBraMod,baseline,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,B: Frozen CBraMod,baseline,EEG,R2,-0.006,,0.0,0.216,0.438,51
+sentence,session position,zuco2,B: Frozen CBraMod,baseline,Control: shuffled labels,R2,-0.01,0.001,0.0,0.45,,51
+sentence,session position,zuco2,B: Frozen CBraMod,baseline,Control: noise input,R2,-0.012,,0.0,0.848,,51
+sentence,session position,zuco2,B: Frozen CBraMod,baseline,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,B: Frozen CBraMod,baseline,EEG,R2,-0.227,,0.0,0.383,0.683,51
+sentence,sentence length (words),zuco2,B: Frozen CBraMod,baseline,Control: shuffled labels,R2,-0.21,0.007,0.0,0.649,,51
+sentence,sentence length (words),zuco2,B: Frozen CBraMod,baseline,Control: noise input,R2,-0.212,,0.0,0.672,,51
+sentence,sentence length (words),zuco2,B: Frozen CBraMod,baseline,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,B: Frozen CBraMod,baseline,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,B: Frozen CBraMod,subject-normalized,EEG,balanced_acc,0.005,,0.062,1.0,1.0,971
+sentence,subject ID,zuco2,B: Frozen CBraMod,subject-normalized,Control: shuffled labels,balanced_acc,0.058,0.007,0.062,0.588,,971
+sentence,subject ID,zuco2,B: Frozen CBraMod,subject-normalized,Control: noise input,balanced_acc,0.002,,0.062,1.0,,971
+sentence,subject ID,zuco2,B: Frozen CBraMod,subject-normalized,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,B: Frozen CBraMod,subject-normalized,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,B: Frozen CBraMod,subject-normalized,EEG,R2,-0.005,,0.0,0.2,0.419,51
+sentence,session position,zuco2,B: Frozen CBraMod,subject-normalized,Control: shuffled labels,R2,-0.011,0.0,0.0,0.595,,51
+sentence,session position,zuco2,B: Frozen CBraMod,subject-normalized,Control: noise input,R2,-0.012,,0.0,0.868,,51
+sentence,session position,zuco2,B: Frozen CBraMod,subject-normalized,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,B: Frozen CBraMod,subject-normalized,EEG,R2,-0.223,,0.0,0.274,0.524,51
+sentence,sentence length (words),zuco2,B: Frozen CBraMod,subject-normalized,Control: shuffled labels,R2,-0.212,0.008,0.0,0.453,,51
+sentence,sentence length (words),zuco2,B: Frozen CBraMod,subject-normalized,Control: noise input,R2,-0.213,,0.0,0.641,,51
+sentence,sentence length (words),zuco2,B: Frozen CBraMod,subject-normalized,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,B: Frozen CBraMod,subject-normalized,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,C: SSL-fine-tuned CBraMod,baseline,EEG,balanced_acc,0.828,,0.062,0.001,0.004,971
+sentence,subject ID,zuco2,C: SSL-fine-tuned CBraMod,baseline,Control: shuffled labels,balanced_acc,0.055,0.004,0.062,0.798,,971
+sentence,subject ID,zuco2,C: SSL-fine-tuned CBraMod,baseline,Control: noise input,balanced_acc,0.063,,0.062,0.449,,971
+sentence,subject ID,zuco2,C: SSL-fine-tuned CBraMod,baseline,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,C: SSL-fine-tuned CBraMod,baseline,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,C: SSL-fine-tuned CBraMod,baseline,EEG,R2,0.044,,0.0,0.016,0.057,51
+sentence,session position,zuco2,C: SSL-fine-tuned CBraMod,baseline,Control: shuffled labels,R2,-0.043,0.047,0.0,0.952,,51
+sentence,session position,zuco2,C: SSL-fine-tuned CBraMod,baseline,Control: noise input,R2,-0.016,,0.0,0.909,,51
+sentence,session position,zuco2,C: SSL-fine-tuned CBraMod,baseline,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,C: SSL-fine-tuned CBraMod,baseline,EEG,R2,-0.222,,0.0,0.815,1.0,51
+sentence,sentence length (words),zuco2,C: SSL-fine-tuned CBraMod,baseline,Control: shuffled labels,R2,-0.216,0.022,0.0,0.808,,51
+sentence,sentence length (words),zuco2,C: SSL-fine-tuned CBraMod,baseline,Control: noise input,R2,-0.189,,0.0,0.248,,51
+sentence,sentence length (words),zuco2,C: SSL-fine-tuned CBraMod,baseline,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,C: SSL-fine-tuned CBraMod,baseline,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,EEG,balanced_acc,0.029,,0.062,1.0,1.0,971
+sentence,subject ID,zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,Control: shuffled labels,balanced_acc,0.053,0.005,0.062,0.92,,971
+sentence,subject ID,zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,Control: noise input,balanced_acc,0.009,,0.062,1.0,,971
+sentence,subject ID,zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,EEG,R2,0.052,,0.0,0.028,0.084,51
+sentence,session position,zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,Control: shuffled labels,R2,-0.045,0.063,0.0,0.898,,51
+sentence,session position,zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,Control: noise input,R2,-0.016,,0.0,0.91,,51
+sentence,session position,zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,EEG,R2,-0.215,,0.0,0.816,1.0,51
+sentence,sentence length (words),zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,Control: shuffled labels,R2,-0.219,0.027,0.0,0.646,,51
+sentence,sentence length (words),zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,Control: noise input,R2,-0.195,,0.0,0.262,,51
+sentence,sentence length (words),zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,C: SSL-fine-tuned CBraMod,subject-normalized,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,D: Word-level fixation EEG,baseline,EEG,balanced_acc,1.0,,0.062,0.001,0.004,971
+sentence,subject ID,zuco2,D: Word-level fixation EEG,baseline,Control: shuffled labels,balanced_acc,0.092,0.032,0.062,0.001,,971
+sentence,subject ID,zuco2,D: Word-level fixation EEG,baseline,Control: noise input,balanced_acc,0.059,,0.062,0.66,,971
+sentence,subject ID,zuco2,D: Word-level fixation EEG,baseline,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,D: Word-level fixation EEG,baseline,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,D: Word-level fixation EEG,baseline,EEG,R2,-0.058,,0.0,0.121,0.266,51
+sentence,session position,zuco2,D: Word-level fixation EEG,baseline,Control: shuffled labels,R2,-0.054,0.04,0.0,0.981,,51
+sentence,session position,zuco2,D: Word-level fixation EEG,baseline,Control: noise input,R2,-0.016,,0.0,0.661,,51
+sentence,session position,zuco2,D: Word-level fixation EEG,baseline,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,D: Word-level fixation EEG,baseline,EEG,R2,-0.221,,0.0,0.014,0.053,51
+sentence,sentence length (words),zuco2,D: Word-level fixation EEG,baseline,Control: shuffled labels,R2,-0.189,0.047,0.0,0.595,,51
+sentence,sentence length (words),zuco2,D: Word-level fixation EEG,baseline,Control: noise input,R2,-0.266,,0.0,0.734,,51
+sentence,sentence length (words),zuco2,D: Word-level fixation EEG,baseline,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,D: Word-level fixation EEG,baseline,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,D: Word-level fixation EEG,subject-normalized,EEG,balanced_acc,0.023,,0.062,1.0,1.0,971
+sentence,subject ID,zuco2,D: Word-level fixation EEG,subject-normalized,Control: shuffled labels,balanced_acc,0.066,0.001,0.062,0.356,,971
+sentence,subject ID,zuco2,D: Word-level fixation EEG,subject-normalized,Control: noise input,balanced_acc,0.001,,0.062,1.0,,971
+sentence,subject ID,zuco2,D: Word-level fixation EEG,subject-normalized,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,D: Word-level fixation EEG,subject-normalized,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,D: Word-level fixation EEG,subject-normalized,EEG,R2,-0.282,,0.0,0.947,1.0,51
+sentence,session position,zuco2,D: Word-level fixation EEG,subject-normalized,Control: shuffled labels,R2,-0.065,0.102,0.0,0.878,,51
+sentence,session position,zuco2,D: Word-level fixation EEG,subject-normalized,Control: noise input,R2,-0.016,,0.0,0.651,,51
+sentence,session position,zuco2,D: Word-level fixation EEG,subject-normalized,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,D: Word-level fixation EEG,subject-normalized,EEG,R2,-0.05,,0.0,0.027,0.084,51
+sentence,sentence length (words),zuco2,D: Word-level fixation EEG,subject-normalized,Control: shuffled labels,R2,-0.216,0.013,0.0,0.478,,51
+sentence,sentence length (words),zuco2,D: Word-level fixation EEG,subject-normalized,Control: noise input,R2,-0.268,,0.0,0.738,,51
+sentence,sentence length (words),zuco2,D: Word-level fixation EEG,subject-normalized,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,D: Word-level fixation EEG,subject-normalized,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,E: Frozen LaBraM,baseline,EEG,balanced_acc,0.985,,0.062,0.001,0.004,971
+sentence,subject ID,zuco2,E: Frozen LaBraM,baseline,Control: shuffled labels,balanced_acc,0.061,0.002,0.062,0.559,,971
+sentence,subject ID,zuco2,E: Frozen LaBraM,baseline,Control: noise input,balanced_acc,0.064,,0.062,0.425,,971
+sentence,subject ID,zuco2,E: Frozen LaBraM,baseline,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,E: Frozen LaBraM,baseline,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,E: Frozen LaBraM,baseline,EEG,R2,0.008,,0.0,0.001,0.004,51
+sentence,session position,zuco2,E: Frozen LaBraM,baseline,Control: shuffled labels,R2,-0.012,0.005,0.0,0.629,,51
+sentence,session position,zuco2,E: Frozen LaBraM,baseline,Control: noise input,R2,-0.009,,0.0,0.355,,51
+sentence,session position,zuco2,E: Frozen LaBraM,baseline,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,E: Frozen LaBraM,baseline,EEG,R2,-0.263,,0.0,0.829,1.0,51
+sentence,sentence length (words),zuco2,E: Frozen LaBraM,baseline,Control: shuffled labels,R2,-0.234,0.087,0.0,0.108,,51
+sentence,sentence length (words),zuco2,E: Frozen LaBraM,baseline,Control: noise input,R2,-0.207,,0.0,0.532,,51
+sentence,sentence length (words),zuco2,E: Frozen LaBraM,baseline,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,E: Frozen LaBraM,baseline,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,E: Frozen LaBraM,subject-normalized,EEG,balanced_acc,0.001,,0.062,1.0,1.0,971
+sentence,subject ID,zuco2,E: Frozen LaBraM,subject-normalized,Control: shuffled labels,balanced_acc,0.065,0.005,0.062,0.403,,971
+sentence,subject ID,zuco2,E: Frozen LaBraM,subject-normalized,Control: noise input,balanced_acc,0.0,,0.062,1.0,,971
+sentence,subject ID,zuco2,E: Frozen LaBraM,subject-normalized,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,E: Frozen LaBraM,subject-normalized,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,E: Frozen LaBraM,subject-normalized,EEG,R2,0.014,,0.0,0.001,0.004,51
+sentence,session position,zuco2,E: Frozen LaBraM,subject-normalized,Control: shuffled labels,R2,-0.008,0.005,0.0,0.561,,51
+sentence,session position,zuco2,E: Frozen LaBraM,subject-normalized,Control: noise input,R2,-0.009,,0.0,0.355,,51
+sentence,session position,zuco2,E: Frozen LaBraM,subject-normalized,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,E: Frozen LaBraM,subject-normalized,EEG,R2,-0.262,,0.0,0.877,1.0,51
+sentence,sentence length (words),zuco2,E: Frozen LaBraM,subject-normalized,Control: shuffled labels,R2,-0.2,0.048,0.0,0.116,,51
+sentence,sentence length (words),zuco2,E: Frozen LaBraM,subject-normalized,Control: noise input,R2,-0.207,,0.0,0.506,,51
+sentence,sentence length (words),zuco2,E: Frozen LaBraM,subject-normalized,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,E: Frozen LaBraM,subject-normalized,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,E_ea: LaBraM + EA,baseline,EEG,balanced_acc,0.701,,0.062,0.001,0.004,971
+sentence,subject ID,zuco2,E_ea: LaBraM + EA,baseline,Control: shuffled labels,balanced_acc,0.071,0.002,0.062,0.126,,971
+sentence,subject ID,zuco2,E_ea: LaBraM + EA,baseline,Control: noise input,balanced_acc,0.062,,0.062,0.491,,971
+sentence,subject ID,zuco2,E_ea: LaBraM + EA,baseline,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,E_ea: LaBraM + EA,baseline,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,E_ea: LaBraM + EA,baseline,EEG,R2,-0.005,,0.0,0.074,0.188,51
+sentence,session position,zuco2,E_ea: LaBraM + EA,baseline,Control: shuffled labels,R2,-0.007,0.005,0.0,0.272,,51
+sentence,session position,zuco2,E_ea: LaBraM + EA,baseline,Control: noise input,R2,-0.01,,0.0,0.376,,51
+sentence,session position,zuco2,E_ea: LaBraM + EA,baseline,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,E_ea: LaBraM + EA,baseline,EEG,R2,-0.242,,0.0,0.824,1.0,51
+sentence,sentence length (words),zuco2,E_ea: LaBraM + EA,baseline,Control: shuffled labels,R2,-0.233,0.057,0.0,0.188,,51
+sentence,sentence length (words),zuco2,E_ea: LaBraM + EA,baseline,Control: noise input,R2,-0.207,,0.0,0.527,,51
+sentence,sentence length (words),zuco2,E_ea: LaBraM + EA,baseline,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,E_ea: LaBraM + EA,baseline,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,E_ea: LaBraM + EA,subject-normalized,EEG,balanced_acc,0.004,,0.062,1.0,1.0,971
+sentence,subject ID,zuco2,E_ea: LaBraM + EA,subject-normalized,Control: shuffled labels,balanced_acc,0.07,0.007,0.062,0.102,,971
+sentence,subject ID,zuco2,E_ea: LaBraM + EA,subject-normalized,Control: noise input,balanced_acc,0.0,,0.062,1.0,,971
+sentence,subject ID,zuco2,E_ea: LaBraM + EA,subject-normalized,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,E_ea: LaBraM + EA,subject-normalized,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,E_ea: LaBraM + EA,subject-normalized,EEG,R2,-0.005,,0.0,0.098,0.231,51
+sentence,session position,zuco2,E_ea: LaBraM + EA,subject-normalized,Control: shuffled labels,R2,-0.008,0.006,0.0,0.264,,51
+sentence,session position,zuco2,E_ea: LaBraM + EA,subject-normalized,Control: noise input,R2,-0.01,,0.0,0.375,,51
+sentence,session position,zuco2,E_ea: LaBraM + EA,subject-normalized,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,E_ea: LaBraM + EA,subject-normalized,EEG,R2,-0.25,,0.0,0.846,1.0,51
+sentence,sentence length (words),zuco2,E_ea: LaBraM + EA,subject-normalized,Control: shuffled labels,R2,-0.249,0.07,0.0,0.237,,51
+sentence,sentence length (words),zuco2,E_ea: LaBraM + EA,subject-normalized,Control: noise input,R2,-0.207,,0.0,0.499,,51
+sentence,sentence length (words),zuco2,E_ea: LaBraM + EA,subject-normalized,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,E_ea: LaBraM + EA,subject-normalized,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,A_ea: Band-power + EA,baseline,EEG,balanced_acc,0.948,,0.062,0.001,0.004,971
+sentence,subject ID,zuco2,A_ea: Band-power + EA,baseline,Control: shuffled labels,balanced_acc,0.061,0.012,0.062,0.507,,971
+sentence,subject ID,zuco2,A_ea: Band-power + EA,baseline,Control: noise input,balanced_acc,0.05,,0.062,0.938,,971
+sentence,subject ID,zuco2,A_ea: Band-power + EA,baseline,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,A_ea: Band-power + EA,baseline,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,A_ea: Band-power + EA,baseline,EEG,R2,0.226,,0.0,0.001,0.004,51
+sentence,session position,zuco2,A_ea: Band-power + EA,baseline,Control: shuffled labels,R2,0.006,0.023,0.0,0.004,,51
+sentence,session position,zuco2,A_ea: Band-power + EA,baseline,Control: noise input,R2,-0.01,,0.0,0.096,,51
+sentence,session position,zuco2,A_ea: Band-power + EA,baseline,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,A_ea: Band-power + EA,baseline,EEG,R2,-0.209,,0.0,0.598,0.963,51
+sentence,sentence length (words),zuco2,A_ea: Band-power + EA,baseline,Control: shuffled labels,R2,-0.204,0.009,0.0,0.376,,51
+sentence,sentence length (words),zuco2,A_ea: Band-power + EA,baseline,Control: noise input,R2,-0.209,,0.0,0.539,,51
+sentence,sentence length (words),zuco2,A_ea: Band-power + EA,baseline,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,A_ea: Band-power + EA,baseline,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,A_ea: Band-power + EA,subject-normalized,EEG,balanced_acc,0.013,,0.062,1.0,1.0,971
+sentence,subject ID,zuco2,A_ea: Band-power + EA,subject-normalized,Control: shuffled labels,balanced_acc,0.06,0.002,0.062,0.642,,971
+sentence,subject ID,zuco2,A_ea: Band-power + EA,subject-normalized,Control: noise input,balanced_acc,0.0,,0.062,1.0,,971
+sentence,subject ID,zuco2,A_ea: Band-power + EA,subject-normalized,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,A_ea: Band-power + EA,subject-normalized,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,A_ea: Band-power + EA,subject-normalized,EEG,R2,-0.032,,0.0,0.264,0.512,51
+sentence,session position,zuco2,A_ea: Band-power + EA,subject-normalized,Control: shuffled labels,R2,0.0,0.011,0.0,0.004,,51
+sentence,session position,zuco2,A_ea: Band-power + EA,subject-normalized,Control: noise input,R2,-0.01,,0.0,0.112,,51
+sentence,session position,zuco2,A_ea: Band-power + EA,subject-normalized,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,A_ea: Band-power + EA,subject-normalized,EEG,R2,-0.213,,0.0,0.899,1.0,51
+sentence,sentence length (words),zuco2,A_ea: Band-power + EA,subject-normalized,Control: shuffled labels,R2,-0.212,0.004,0.0,0.655,,51
+sentence,sentence length (words),zuco2,A_ea: Band-power + EA,subject-normalized,Control: noise input,R2,-0.21,,0.0,0.565,,51
+sentence,sentence length (words),zuco2,A_ea: Band-power + EA,subject-normalized,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,A_ea: Band-power + EA,subject-normalized,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,B_ea: Frozen CBraMod + EA,baseline,EEG,balanced_acc,0.497,,0.062,0.001,0.004,971
+sentence,subject ID,zuco2,B_ea: Frozen CBraMod + EA,baseline,Control: shuffled labels,balanced_acc,0.058,0.005,0.062,0.821,,971
+sentence,subject ID,zuco2,B_ea: Frozen CBraMod + EA,baseline,Control: noise input,balanced_acc,0.076,,0.062,0.052,,971
+sentence,subject ID,zuco2,B_ea: Frozen CBraMod + EA,baseline,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,B_ea: Frozen CBraMod + EA,baseline,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,B_ea: Frozen CBraMod + EA,baseline,EEG,R2,-0.027,,0.0,0.752,1.0,51
+sentence,session position,zuco2,B_ea: Frozen CBraMod + EA,baseline,Control: shuffled labels,R2,-0.005,0.01,0.0,0.019,,51
+sentence,session position,zuco2,B_ea: Frozen CBraMod + EA,baseline,Control: noise input,R2,-0.012,,0.0,0.839,,51
+sentence,session position,zuco2,B_ea: Frozen CBraMod + EA,baseline,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,B_ea: Frozen CBraMod + EA,baseline,EEG,R2,-0.295,,0.0,0.627,0.991,51
+sentence,sentence length (words),zuco2,B_ea: Frozen CBraMod + EA,baseline,Control: shuffled labels,R2,-0.21,0.005,0.0,0.719,,51
+sentence,sentence length (words),zuco2,B_ea: Frozen CBraMod + EA,baseline,Control: noise input,R2,-0.212,,0.0,0.666,,51
+sentence,sentence length (words),zuco2,B_ea: Frozen CBraMod + EA,baseline,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,B_ea: Frozen CBraMod + EA,baseline,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,EEG,balanced_acc,0.0,,0.062,1.0,1.0,971
+sentence,subject ID,zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,Control: shuffled labels,balanced_acc,0.063,0.004,0.062,0.563,,971
+sentence,subject ID,zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,Control: noise input,balanced_acc,0.002,,0.062,1.0,,971
+sentence,subject ID,zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,EEG,R2,-0.031,,0.0,0.728,1.0,51
+sentence,session position,zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,Control: shuffled labels,R2,-0.005,0.008,0.0,0.021,,51
+sentence,session position,zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,Control: noise input,R2,-0.012,,0.0,0.864,,51
+sentence,session position,zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,EEG,R2,-0.27,,0.0,0.698,1.0,51
+sentence,sentence length (words),zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,Control: shuffled labels,R2,-0.216,0.004,0.0,0.665,,51
+sentence,sentence length (words),zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,Control: noise input,R2,-0.213,,0.0,0.638,,51
+sentence,sentence length (words),zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,B_ea: Frozen CBraMod + EA,subject-normalized,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,F: Frozen EEGPT,baseline,EEG,balanced_acc,0.79,,0.062,0.001,0.004,971
+sentence,subject ID,zuco2,F: Frozen EEGPT,baseline,Control: shuffled labels,balanced_acc,0.067,0.008,0.062,0.363,,971
+sentence,subject ID,zuco2,F: Frozen EEGPT,baseline,Control: noise input,balanced_acc,0.071,,0.062,0.142,,971
+sentence,subject ID,zuco2,F: Frozen EEGPT,baseline,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,F: Frozen EEGPT,baseline,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,F: Frozen EEGPT,baseline,EEG,R2,-0.115,,0.0,0.759,1.0,51
+sentence,session position,zuco2,F: Frozen EEGPT,baseline,Control: shuffled labels,R2,0.008,0.026,0.0,0.085,,51
+sentence,session position,zuco2,F: Frozen EEGPT,baseline,Control: noise input,R2,0.003,,0.0,0.151,,51
+sentence,session position,zuco2,F: Frozen EEGPT,baseline,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,F: Frozen EEGPT,baseline,EEG,R2,-0.2,,0.0,0.63,0.991,51
+sentence,sentence length (words),zuco2,F: Frozen EEGPT,baseline,Control: shuffled labels,R2,-0.317,0.129,0.0,0.897,,51
+sentence,sentence length (words),zuco2,F: Frozen EEGPT,baseline,Control: noise input,R2,-0.205,,0.0,0.101,,51
+sentence,sentence length (words),zuco2,F: Frozen EEGPT,baseline,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,F: Frozen EEGPT,baseline,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,F: Frozen EEGPT,subject-normalized,EEG,balanced_acc,0.027,,0.062,1.0,1.0,971
+sentence,subject ID,zuco2,F: Frozen EEGPT,subject-normalized,Control: shuffled labels,balanced_acc,0.064,0.011,0.062,0.514,,971
+sentence,subject ID,zuco2,F: Frozen EEGPT,subject-normalized,Control: noise input,balanced_acc,0.016,,0.062,1.0,,971
+sentence,subject ID,zuco2,F: Frozen EEGPT,subject-normalized,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,F: Frozen EEGPT,subject-normalized,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,F: Frozen EEGPT,subject-normalized,EEG,R2,-0.14,,0.0,0.864,1.0,51
+sentence,session position,zuco2,F: Frozen EEGPT,subject-normalized,Control: shuffled labels,R2,0.005,0.017,0.0,0.153,,51
+sentence,session position,zuco2,F: Frozen EEGPT,subject-normalized,Control: noise input,R2,0.003,,0.0,0.145,,51
+sentence,session position,zuco2,F: Frozen EEGPT,subject-normalized,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,F: Frozen EEGPT,subject-normalized,EEG,R2,-0.225,,0.0,0.647,0.998,51
+sentence,sentence length (words),zuco2,F: Frozen EEGPT,subject-normalized,Control: shuffled labels,R2,-0.327,0.106,0.0,0.913,,51
+sentence,sentence length (words),zuco2,F: Frozen EEGPT,subject-normalized,Control: noise input,R2,-0.206,,0.0,0.086,,51
+sentence,sentence length (words),zuco2,F: Frozen EEGPT,subject-normalized,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,F: Frozen EEGPT,subject-normalized,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,F_ea: EEGPT + EA,baseline,EEG,balanced_acc,0.635,,0.062,0.001,0.004,971
+sentence,subject ID,zuco2,F_ea: EEGPT + EA,baseline,Control: shuffled labels,balanced_acc,0.053,0.007,0.062,0.927,,971
+sentence,subject ID,zuco2,F_ea: EEGPT + EA,baseline,Control: noise input,balanced_acc,0.048,,0.062,0.97,,971
+sentence,subject ID,zuco2,F_ea: EEGPT + EA,baseline,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,F_ea: EEGPT + EA,baseline,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,F_ea: EEGPT + EA,baseline,EEG,R2,-0.08,,0.0,0.958,1.0,51
+sentence,session position,zuco2,F_ea: EEGPT + EA,baseline,Control: shuffled labels,R2,-0.022,0.033,0.0,0.252,,51
+sentence,session position,zuco2,F_ea: EEGPT + EA,baseline,Control: noise input,R2,0.002,,0.0,0.162,,51
+sentence,session position,zuco2,F_ea: EEGPT + EA,baseline,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,F_ea: EEGPT + EA,baseline,EEG,R2,-0.261,,0.0,0.81,1.0,51
+sentence,sentence length (words),zuco2,F_ea: EEGPT + EA,baseline,Control: shuffled labels,R2,-0.205,0.017,0.0,0.581,,51
+sentence,sentence length (words),zuco2,F_ea: EEGPT + EA,baseline,Control: noise input,R2,-0.205,,0.0,0.104,,51
+sentence,sentence length (words),zuco2,F_ea: EEGPT + EA,baseline,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,F_ea: EEGPT + EA,baseline,Control: trial position,R2,-0.249,,0.0,0.939,,51
+sentence,subject ID,zuco2,F_ea: EEGPT + EA,subject-normalized,EEG,balanced_acc,0.039,,0.062,1.0,1.0,971
+sentence,subject ID,zuco2,F_ea: EEGPT + EA,subject-normalized,Control: shuffled labels,balanced_acc,0.063,0.014,0.062,0.16,,971
+sentence,subject ID,zuco2,F_ea: EEGPT + EA,subject-normalized,Control: noise input,balanced_acc,0.016,,0.062,1.0,,971
+sentence,subject ID,zuco2,F_ea: EEGPT + EA,subject-normalized,Control: length-only,balanced_acc,0.113,,0.062,0.001,,971
+sentence,subject ID,zuco2,F_ea: EEGPT + EA,subject-normalized,Control: trial position,balanced_acc,0.046,,0.062,0.993,,971
+sentence,session position,zuco2,F_ea: EEGPT + EA,subject-normalized,EEG,R2,-0.075,,0.0,0.697,1.0,51
+sentence,session position,zuco2,F_ea: EEGPT + EA,subject-normalized,Control: shuffled labels,R2,-0.011,0.023,0.0,0.176,,51
+sentence,session position,zuco2,F_ea: EEGPT + EA,subject-normalized,Control: noise input,R2,0.003,,0.0,0.158,,51
+sentence,session position,zuco2,F_ea: EEGPT + EA,subject-normalized,Control: length-only,R2,0.169,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,F_ea: EEGPT + EA,subject-normalized,EEG,R2,-0.239,,0.0,0.829,1.0,51
+sentence,sentence length (words),zuco2,F_ea: EEGPT + EA,subject-normalized,Control: shuffled labels,R2,-0.219,0.012,0.0,0.589,,51
+sentence,sentence length (words),zuco2,F_ea: EEGPT + EA,subject-normalized,Control: noise input,R2,-0.206,,0.0,0.095,,51
+sentence,sentence length (words),zuco2,F_ea: EEGPT + EA,subject-normalized,Control: length-only,R2,0.327,,0.0,0.001,,51
+sentence,sentence length (words),zuco2,F_ea: EEGPT + EA,subject-normalized,Control: trial position,R2,-0.249,,0.0,0.939,,51
+word,content vs function word,zuco2,D-word: fixation-locked band power,baseline,EEG,balanced_acc,0.523,,0.5,0.101,0.234,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,baseline,Control: shuffled labels,balanced_acc,0.491,0.039,0.5,0.242,,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,baseline,Control: noise input,balanced_acc,0.466,,0.5,0.958,,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,baseline,Control: fixation measures only,balanced_acc,0.545,,0.5,0.017,,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,baseline,EEG + fixation measures,balanced_acc,0.545,,0.5,0.017,,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,baseline,Control: length-only,balanced_acc,0.554,,0.5,0.01,,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,baseline,Control: trial position,balanced_acc,0.514,,0.5,0.254,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,baseline,EEG,R2,-0.007,,0.0,0.096,0.23,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,baseline,Control: shuffled labels,R2,-0.004,0.001,0.0,0.482,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,baseline,Control: noise input,R2,-0.007,,0.0,0.658,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,baseline,Control: fixation measures only,R2,0.049,,0.0,0.001,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,baseline,EEG + fixation measures,R2,0.05,,0.0,0.001,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,baseline,Control: length-only,R2,-0.006,,0.0,0.124,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,baseline,Control: trial position,R2,-0.008,,0.0,0.735,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,baseline,EEG,R2,-0.001,,0.0,0.205,0.422,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,baseline,Control: shuffled labels,R2,-0.001,0.002,0.0,0.615,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,baseline,Control: noise input,R2,-0.001,,0.0,0.757,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,baseline,Control: fixation measures only,R2,0.069,,0.0,0.001,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,baseline,EEG + fixation measures,R2,0.073,,0.0,0.001,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,baseline,Control: length-only,R2,0.003,,0.0,0.035,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,baseline,Control: trial position,R2,-0.0,,0.0,0.298,,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,subject-normalized,EEG,balanced_acc,0.519,,0.5,0.198,0.419,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,subject-normalized,Control: shuffled labels,balanced_acc,0.508,0.018,0.5,0.268,,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,subject-normalized,Control: noise input,balanced_acc,0.466,,0.5,0.958,,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,subject-normalized,Control: fixation measures only,balanced_acc,0.545,,0.5,0.017,,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,subject-normalized,EEG + fixation measures,balanced_acc,0.551,,0.5,0.007,,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,subject-normalized,Control: length-only,balanced_acc,0.554,,0.5,0.01,,717
+word,content vs function word,zuco2,D-word: fixation-locked band power,subject-normalized,Control: trial position,balanced_acc,0.514,,0.5,0.254,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,subject-normalized,EEG,R2,-0.003,,0.0,0.028,0.084,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,subject-normalized,Control: shuffled labels,R2,-0.007,0.0,0.0,0.355,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,subject-normalized,Control: noise input,R2,-0.007,,0.0,0.658,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,subject-normalized,Control: fixation measures only,R2,0.049,,0.0,0.001,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,subject-normalized,EEG + fixation measures,R2,0.046,,0.0,0.001,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,subject-normalized,Control: length-only,R2,-0.006,,0.0,0.124,,717
+word,word length (letters),zuco2,D-word: fixation-locked band power,subject-normalized,Control: trial position,R2,-0.008,,0.0,0.735,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,subject-normalized,EEG,R2,0.003,,0.0,0.053,0.14,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,subject-normalized,Control: shuffled labels,R2,-0.001,0.002,0.0,0.443,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,subject-normalized,Control: noise input,R2,-0.001,,0.0,0.757,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,subject-normalized,Control: fixation measures only,R2,0.069,,0.0,0.001,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,subject-normalized,EEG + fixation measures,R2,0.07,,0.0,0.001,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,subject-normalized,Control: length-only,R2,0.003,,0.0,0.035,,717
+word,word frequency (Zipf),zuco2,D-word: fixation-locked band power,subject-normalized,Control: trial position,R2,-0.0,,0.0,0.298,,717

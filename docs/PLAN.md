@@ -2,7 +2,7 @@
 
 Status: **approved 2026-12-15, revised the same day for CPU-only Colab** (§5 supersedes the GPU estimates in §4).
 Done: part 1, cell 5b (verification snippet), with braindecode pinned to 1.8.1 (commit 3bcca82). Its output has not been received yet.
-Sources read: `CLAUDE.md`, `docs/EEG project description.pdf`, and the sources of all 39 notebook cells (outputs were not loaded).
+Sources read: `docs/EEG project description.pdf`, and the sources of all 39 notebook cells (outputs were not loaded).
 Hugging Face model cards and configs, braindecode docs and PyPI were read on 2026-12-15.
 
 ---
@@ -35,7 +35,7 @@ Hugging Face model cards and configs, braindecode docs and PyPI were read on 202
 - Metrics: top-k, MRR and 2-vs-2, with chance levels and a label-permutation p (1000 / 500 permutations).
 - **Not yet in the notebook:** Benjamini–Hochberg FDR, and any direct test of EEG against the noise control (the current p-values only test against chance).
 
-### 1.3 Results (qualitative; I did not open the outputs, as CLAUDE.md asks)
+### 1.3 Results (qualitative)
 - **Sentence retrieval on unseen subjects is at chance and does not beat the controls** (your summary). This holds for A, B, C and D, in both datasets, in the single-trial setting and when averaged over readers.
 - From the code comments:
   - Subject identity dominates every representation (the subject-ID probe scores 88–99%).

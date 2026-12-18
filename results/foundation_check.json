@@ -1,0 +1,135 @@
+{
+ "braindecode": "1.8.1",
+ "device": "cpu",
+ "threads": 1,
+ "CBraMod": {
+  "weights": {
+   "ckpt_tensors": 211,
+   "identical": 211,
+   "not_loaded": [],
+   "model_only": []
+  },
+  "zuco 19ch x 400": {
+   "input": [
+    19,
+    400
+   ],
+   "output": [
+    2,
+    19,
+    2,
+    200
+   ],
+   "sec_per_trial": 0.03414,
+   "minutes_per_10k_trials": 5.7
+  }
+ },
+ "Labram": {
+  "weights": {
+   "ckpt_tensors": 221,
+   "identical": 221,
+   "not_loaded": [],
+   "model_only": [
+    "final_layer.weight",
+    "final_layer.bias"
+   ]
+  },
+  "neural_tokenizer": true,
+  "patch_size": 200,
+  "zuco 19ch x 400, ch_names": {
+   "input": [
+    19,
+    400
+   ],
+   "error": "RuntimeError('The size of tensor a (39) must match the size of tensor b (286) at non-singleton dimension 1')"
+  },
+  "zuco 19ch x 400, ch_names, plain": {
+   "input": [
+    19,
+    400
+   ],
+   "error": "RuntimeError('The size of tensor a (39) must match the size of tensor b (286) at non-singleton dimension 1')"
+  }
+ },
+ "EEGPT": {
+  "config": {
+   "n_outputs": 1,
+   "n_chans": 62,
+   "n_times": 1024,
+   "input_window_seconds": null,
+   "sfreq": 256,
+   "braindecode_version": "1.3.1"
+  },
+  "n_ckpt_channel_names": 62,
+  "weights": {
+   "ckpt_tensors": 103,
+   "identical": 103,
+   "not_loaded": [],
+   "model_only": [
+    "final_layer.probe1.bias",
+    "final_layer.probe1.parametrizations.weight.original",
+    "final_layer.probe2.bias",
+    "final_layer.probe2.parametrizations.weight.original"
+   ]
+  },
+  "n_chans": 62,
+  "n_times": 1024,
+  "chans_id": [
+   1,
+   62
+  ],
+  "params_M": 25.32,
+  "native 62ch x 1024": {
+   "input": [
+    62,
+    1024
+   ],
+   "output": {
+    "features": [
+     2,
+     31,
+     2048
+    ],
+    "cls_token": "NoneType"
+   },
+   "sec_per_trial": 2.75321,
+   "minutes_per_10k_trials": 458.9
+  },
+  "62ch x 512": {
+   "input": [
+    62,
+    512
+   ],
+   "error": "ValueError('Patch shape mismatch: got (15, 62), expected (31, 62)')"
+  },
+  "ids19": [
+   0,
+   2,
+   7,
+   9,
+   11,
+   13,
+   15,
+   25,
+   27,
+   29,
+   31,
+   33,
+   43,
+   45,
+   47,
+   49,
+   51,
+   59,
+   61
+  ],
+  "ids19_among_pretrained_ids": true,
+  "zuco 19ch x 512": {
+   "input": [
+    19,
+    512
+   ],
+   "error": "ValueError('Patch shape mismatch: got (15, 19), expected (31, 62)')"
+  }
+ }
+}

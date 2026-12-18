@@ -1,0 +1,73 @@
+dataset,representation,seed,quality_metric,spearman_rho_vs_rank,p
+zuco1,A: Band-power,0,nan_fraction,,
+zuco1,A: Band-power,0,max_abs_amp,-0.0642604849714673,0.5169327046513015
+zuco1,A: Band-power,0,clip_fraction,,
+zuco1,A: Band-power,0,high_freq_ratio,-0.10467611927832902,0.29028457278857644
+zuco1,A: Band-power,0,line_noise_ratio,0.08541558524776464,0.3886212010517818
+zuco1,A: Band-power,0,omission_rate,-0.030098227878898688,0.7616598377970212
+zuco1,A: Band-power,1,nan_fraction,,
+zuco1,A: Band-power,1,max_abs_amp,-0.14768510620208256,0.13462437365800037
+zuco1,A: Band-power,1,clip_fraction,,
+zuco1,A: Band-power,1,high_freq_ratio,0.12169333858599903,0.21846742932010832
+zuco1,A: Band-power,1,line_noise_ratio,0.10190202959645808,0.3033278267745328
+zuco1,A: Band-power,1,omission_rate,-0.02140140648100285,0.8292689824370385
+zuco1,B: Frozen CBraMod,0,nan_fraction,,
+zuco1,B: Frozen CBraMod,0,max_abs_amp,0.14891619652064134,0.1313692662548921
+zuco1,B: Frozen CBraMod,0,clip_fraction,,
+zuco1,B: Frozen CBraMod,0,high_freq_ratio,0.049030388218721875,0.621116938707378
+zuco1,B: Frozen CBraMod,0,line_noise_ratio,-0.011259699514747841,0.9096796549365733
+zuco1,B: Frozen CBraMod,0,omission_rate,-0.03379756163136379,0.7334043972308979
+zuco1,B: Frozen CBraMod,1,nan_fraction,,
+zuco1,B: Frozen CBraMod,1,max_abs_amp,0.1635899977437477,0.09704885316751947
+zuco1,B: Frozen CBraMod,1,clip_fraction,,
+zuco1,B: Frozen CBraMod,1,high_freq_ratio,0.0985179707809866,0.3197507705907821
+zuco1,B: Frozen CBraMod,1,line_noise_ratio,0.050096868457265506,0.613536087714396
+zuco1,B: Frozen CBraMod,1,omission_rate,-0.10624122580859287,0.28309230056491097
+zuco1,C: SSL-fine-tuned CBraMod,0,nan_fraction,,
+zuco1,C: SSL-fine-tuned CBraMod,0,max_abs_amp,0.022480784531594855,0.8207988334188564
+zuco1,C: SSL-fine-tuned CBraMod,0,clip_fraction,,
+zuco1,C: SSL-fine-tuned CBraMod,0,high_freq_ratio,0.039604173461546884,0.6897752171589813
+zuco1,C: SSL-fine-tuned CBraMod,0,line_noise_ratio,-0.09165201877870241,0.3547975609585833
+zuco1,C: SSL-fine-tuned CBraMod,0,omission_rate,0.035517076649910384,0.720388350867943
+zuco1,C: SSL-fine-tuned CBraMod,1,nan_fraction,,
+zuco1,C: SSL-fine-tuned CBraMod,1,max_abs_amp,0.013325293958625797,0.8932006226482012
+zuco1,C: SSL-fine-tuned CBraMod,1,clip_fraction,,
+zuco1,C: SSL-fine-tuned CBraMod,1,high_freq_ratio,0.02657054009611447,0.7888996872621163
+zuco1,C: SSL-fine-tuned CBraMod,1,line_noise_ratio,-0.10805922201370192,0.2748884670424296
+zuco1,C: SSL-fine-tuned CBraMod,1,omission_rate,-0.08976405299182862,0.3648382129431409
+zuco2,A: Band-power,0,nan_fraction,,
+zuco2,A: Band-power,0,max_abs_amp,0.1658103918312705,0.24489531379102136
+zuco2,A: Band-power,0,clip_fraction,,
+zuco2,A: Band-power,0,high_freq_ratio,-0.0003168639756535336,0.9982392609652693
+zuco2,A: Band-power,0,line_noise_ratio,0.09845416386377649,0.4918651120618013
+zuco2,A: Band-power,0,omission_rate,-0.2689730124112376,0.05631783977113336
+zuco2,A: Band-power,1,nan_fraction,,
+zuco2,A: Band-power,1,max_abs_amp,0.25768485245045925,0.06791324087859028
+zuco2,A: Band-power,1,clip_fraction,,
+zuco2,A: Band-power,1,high_freq_ratio,-0.07161936693194423,0.6174786593632542
+zuco2,A: Band-power,1,line_noise_ratio,0.28711126743513926,0.0410739107457538
+zuco2,A: Band-power,1,omission_rate,-0.19518601789466272,0.1698787431714834
+zuco2,B: Frozen CBraMod,0,nan_fraction,,
+zuco2,B: Frozen CBraMod,0,max_abs_amp,0.11399598620381096,0.4257337520530733
+zuco2,B: Frozen CBraMod,0,clip_fraction,,
+zuco2,B: Frozen CBraMod,0,high_freq_ratio,0.023541665141374783,0.8697501605404181
+zuco2,B: Frozen CBraMod,0,line_noise_ratio,0.05432691955701873,0.7049601442776587
+zuco2,B: Frozen CBraMod,0,omission_rate,0.012771160935964072,0.9291241581178498
+zuco2,B: Frozen CBraMod,1,nan_fraction,,
+zuco2,B: Frozen CBraMod,1,max_abs_amp,0.05203334760129948,0.716884265864641
+zuco2,B: Frozen CBraMod,1,clip_fraction,,
+zuco2,B: Frozen CBraMod,1,high_freq_ratio,-0.02413731442253492,0.866484200216912
+zuco2,B: Frozen CBraMod,1,line_noise_ratio,0.13169101377247946,0.3569631026661766
+zuco2,B: Frozen CBraMod,1,omission_rate,0.052390773554625146,0.715021543574915
+zuco2,C: SSL-fine-tuned CBraMod,0,nan_fraction,,
+zuco2,C: SSL-fine-tuned CBraMod,0,max_abs_amp,0.3695352853823525,0.007612813593073345
+zuco2,C: SSL-fine-tuned CBraMod,0,clip_fraction,,
+zuco2,C: SSL-fine-tuned CBraMod,0,high_freq_ratio,-0.2954108812442675,0.03532823099672071
+zuco2,C: SSL-fine-tuned CBraMod,0,line_noise_ratio,-0.18424691535605833,0.19556893483056137
+zuco2,C: SSL-fine-tuned CBraMod,0,omission_rate,0.12759886691810615,0.3722307880304556
+zuco2,C: SSL-fine-tuned CBraMod,1,nan_fraction,,
+zuco2,C: SSL-fine-tuned CBraMod,1,max_abs_amp,0.3030935742993523,0.03061822009474296
+zuco2,C: SSL-fine-tuned CBraMod,1,clip_fraction,,
+zuco2,C: SSL-fine-tuned CBraMod,1,high_freq_ratio,-0.03464832401957628,0.8092632020435521
+zuco2,C: SSL-fine-tuned CBraMod,1,line_noise_ratio,-0.14484358197987574,0.3105318765360525
+zuco2,C: SSL-fine-tuned CBraMod,1,omission_rate,-0.11421971644748644,0.42482008660484627

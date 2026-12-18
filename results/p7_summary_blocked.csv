@@ -1,0 +1,25 @@
+experiment,train,test,condition,representation,top1,top5,top5_sd,mrr,p_perm_median,chance_top5,n_test
+dataset transfer,zuco1,zuco1,within-dataset,A: Band-power,0.01,0.077,0.01,0.069,0.623,0.083,104
+dataset transfer,zuco1,zuco1,within-dataset,B: Frozen CBraMod,0.035,0.083,0.015,0.089,0.251,0.083,104
+dataset transfer,zuco1,zuco1,within-dataset,C: SSL-fine-tuned CBraMod,0.006,0.054,0.02,0.061,0.902,0.083,104
+dataset transfer,zuco1,zuco2,cross-dataset,A: Band-power,0.033,0.137,0.052,0.106,0.092,0.077,51
+dataset transfer,zuco1,zuco2,cross-dataset,B: Frozen CBraMod,0.0,0.026,0.023,0.052,0.882,0.077,51
+dataset transfer,zuco1,zuco2,cross-dataset,C: SSL-fine-tuned CBraMod,0.007,0.052,0.011,0.062,0.798,0.077,51
+dataset transfer,zuco2,zuco1,cross-dataset,A: Band-power,0.035,0.147,0.036,0.113,0.012,0.083,104
+dataset transfer,zuco2,zuco1,cross-dataset,B: Frozen CBraMod,0.029,0.093,0.011,0.09,0.483,0.083,104
+dataset transfer,zuco2,zuco1,cross-dataset,C: SSL-fine-tuned CBraMod,0.006,0.087,0.01,0.075,0.517,0.083,104
+dataset transfer,zuco2,zuco2,within-dataset,A: Band-power,0.026,0.098,0.02,0.078,0.294,0.077,51
+dataset transfer,zuco2,zuco2,within-dataset,B: Frozen CBraMod,0.0,0.059,0.052,0.054,0.852,0.077,51
+dataset transfer,zuco2,zuco2,within-dataset,C: SSL-fine-tuned CBraMod,0.007,0.065,0.011,0.069,0.67,0.077,51
+subject generalization,zuco1,zuco1,seen subjects,A: Band-power,0.019,0.084,0.009,0.081,0.338,0.083,502
+subject generalization,zuco1,zuco1,seen subjects,B: Frozen CBraMod,0.019,0.089,0.008,0.081,0.287,0.083,502
+subject generalization,zuco1,zuco1,seen subjects,C: SSL-fine-tuned CBraMod,0.018,0.075,0.001,0.076,0.587,0.083,502
+subject generalization,zuco1,zuco1,unseen subjects,A: Band-power,0.01,0.077,0.01,0.069,0.623,0.083,104
+subject generalization,zuco1,zuco1,unseen subjects,B: Frozen CBraMod,0.035,0.083,0.015,0.089,0.251,0.083,104
+subject generalization,zuco1,zuco1,unseen subjects,C: SSL-fine-tuned CBraMod,0.006,0.054,0.02,0.061,0.902,0.083,104
+subject generalization,zuco2,zuco2,seen subjects,A: Band-power,0.02,0.084,0.003,0.079,0.083,0.077,971
+subject generalization,zuco2,zuco2,seen subjects,B: Frozen CBraMod,0.018,0.083,0.012,0.076,0.238,0.077,971
+subject generalization,zuco2,zuco2,seen subjects,C: SSL-fine-tuned CBraMod,0.022,0.081,0.01,0.079,0.083,0.077,971
+subject generalization,zuco2,zuco2,unseen subjects,A: Band-power,0.026,0.098,0.02,0.078,0.294,0.077,51
+subject generalization,zuco2,zuco2,unseen subjects,B: Frozen CBraMod,0.0,0.059,0.052,0.054,0.852,0.077,51
+subject generalization,zuco2,zuco2,unseen subjects,C: SSL-fine-tuned CBraMod,0.007,0.065,0.011,0.069,0.67,0.077,51
