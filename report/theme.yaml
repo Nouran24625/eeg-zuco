@@ -1,0 +1,39 @@
+# Look of the slides. build_slides.py takes every colour, font and decoration from this file, so another
+# theme is a copy of it with other values:  python report/build_slides.py --theme report/my_theme.yaml
+# `template` may name a .pptx whose slide master (background, logo) is used as the starting point.
+name: "Serenity (warm cream, chocolate brown, whispy blue)"
+template: null
+
+colours:
+  background: "#EDE4D6"    # warm cream
+  title: "#5A3420"         # chocolate brown
+  text: "#3B2A20"          # dark brown for body text
+  muted: "#7A6253"         # captions, small print
+  accent: "#A3BCDB"        # whispy blue
+  accent_dark: "#4E6E93"   # deeper blue for chart lines and big numbers
+  secondary: "#B39A86"     # taupe
+  panel: "#F7F1E7"         # card behind figures and tables
+  panel_border: "#5A3420"
+  chance: "#B5523B"        # chance and reference lines in charts
+  on_dark: "#F7F1E7"       # text on brown blocks
+
+fonts:
+  title: "Cooper Black"    # ships with Microsoft Office for Mac; PowerPoint substitutes if missing
+  body: "Georgia"
+  caption: "Georgia"       # set in italic
+  chart: ["Georgia", "DejaVu Serif"]
+
+sizes:                     # points; 20 pt body stays readable from the back of a room
+  title: 34
+  cover_title: 46
+  body: 20
+  small: 16
+  caption: 14
+  big_number: 66
+
+motifs:
+  stacked_bars: true       # blue / brown / taupe bars at the top right
+  stars: true              # four-point sparkles
+  checkerboard: true       # brown and blue strip at the bottom left
+  footer_pill: true        # brown rounded pill with name, course and slide number
+  panel_border_pt: 1.25

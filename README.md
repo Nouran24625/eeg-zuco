@@ -1,7 +1,7 @@
 # EEG Representation Learning for Language Decoding (ZuCo 1.0 + 2.0)
 
 **Student:** Nouran Ahmed Ahmed Ali Elshikh, ID 320230066
-**Course:** AID 427 New Trends in Data Science, E-JUST (B.Sc. Computer Science and IT, AI and Data Science)
+**Course:** AID 428 New Trends in AI, E-JUST (B.Sc. Computer Science and IT, AI and Data Science)
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nouran24625/eeg-zuco/blob/master/eeg_project_final_v2.ipynb)
 
@@ -263,6 +263,19 @@ loss curve (P4), robustness curves (P6, 16b), the probe heatmap after normalisat
 5. Cell **15i** rebuilds the master table, the figures and `final_key_numbers_blocked.md` from the saved CSVs.
    Copy those files into `results/` and run `python scripts/build_readme_results.py` to refresh this README.
 
+## Report and slides
+
+`report/` builds the written report (`EEG_ZuCo_Report.docx`) and the discussion slides
+(`EEG_ZuCo_Slides.pptx`). Every number and chart in them is read from `results/`, so they stay in step
+with the notebook. Cover details are in `report/meta.yaml`; the slide colours and fonts are in
+`report/theme.yaml` and can be swapped there.
+
+```
+pip install -r report/requirements.txt
+python report/build_report.py
+python report/build_slides.py
+```
+
 ## Repository layout
 
 ```
@@ -281,6 +294,10 @@ scripts/
   build_readme_results.py            fills the Results section of this README from results/
 docs/
   PLAN.md                            design notes
+report/
+  build_report.py, build_slides.py   build the report (.docx) and slides (.pptx) from results/
+  common.py, meta.yaml, theme.yaml   shared loaders and charts, cover details, slide theme
+  figures/                           charts drawn for the report and slides
 ```
 
 The large intermediate files (embeddings, checkpoints, per-subject caches) stay on Google Drive and are

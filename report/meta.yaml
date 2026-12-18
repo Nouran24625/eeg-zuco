@@ -1,0 +1,11 @@
+# Title-page facts for build_report.py and build_slides.py. Empty values print as "[to fill in]".
+title: "EEG Representation Learning for Language Decoding"
+subtitle: "ZuCo 1.0 and 2.0: what EEG can and cannot tell us about the sentence being read"
+project: "Project 1"
+course: "AID 428 New Trends in AI"
+university: "Egypt-Japan University of Science and Technology (E-JUST)"
+student: "Nouran Ahmed Ahmed Ali Elshikh"
+student_id: "320230066"
+department: "AI & Data Science"
+instructor: "Dr. Ahmed Baioumy"
+submission_date: "20 December 2026"
